@@ -7,19 +7,18 @@ import type {
     ChitScheme,
 } from "../types/chit";
 import { ChitRepository } from "../repo/chit.repo";
+import { AdminConfigRepo } from "../repo/adminConfig.repo";
 import { NotificationService } from "../utils/notification.service";
 
 interface CreateChitInput {
     name: string;
     description?: string;
+    addOn?: string;
     packageAmount: number;
     discountType: ChitDiscountType;
     discountValue: number;
-    monthlyAmount: number;
-    joinDeadline: string;
+    tenureMonths: number;
     startDate: string;
-    endDate: string;
-    reminderDate: string;
 }
 
 function isDate(value: string) {
@@ -55,6 +54,30 @@ function addMonths(dateString: string, months: number) {
     ].join("-");
 }
 
+function addMonthsOnFifth(dateString: string, months: number) {
+    const monthDate = addMonths(`${dateString.slice(0, 7)}-01`, months);
+    return `${monthDate.slice(0, 7)}-05`;
+}
+
+function currentDateInIndia() {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Kolkata",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+    }).formatToParts(new Date());
+    const datePart = (type: string) =>
+        parts.find((part) => part.type === type)?.value ?? "";
+    return `${datePart("year")}-${datePart("month")}-${datePart("day")}`;
+}
+
+function lastDayOfCurrentMonth() {
+    const today = currentDateInIndia();
+    const [year, month] = today.split("-").map(Number);
+    const day = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
 function money(value: number) {
     return Math.round((value + Number.EPSILON) * 100) / 100;
 }
@@ -62,19 +85,24 @@ function money(value: number) {
 function installmentsFor(scheme: ChitScheme): ChitInstallment[] {
     const installments: ChitInstallment[] = [];
     let remaining = scheme.payableAmount;
-    let offset = 0;
-    while (remaining > 0) {
-        if (offset >= 600) {
-            throw new ChitError("A scheme cannot have more than 600 monthly installments.", 400);
-        }
-        const dueDate = addMonths(scheme.startDate, offset);
+    const count = scheme.tenureMonths ?? Math.ceil(scheme.payableAmount / scheme.monthlyAmount);
+    if (!Number.isInteger(count) || count < 1 || count > 600) {
+        throw new ChitError("The scheme must have between 1 and 600 monthly installments.", 400);
+    }
+    for (let offset = 0; offset < count; offset += 1) {
+        const dueDate = addMonthsOnFifth(scheme.startDate, offset);
         if (dueDate > scheme.endDate) {
             throw new ChitError(
                 "The payment end date does not allow enough monthly installments to reach the scheme amount.",
                 400
             );
         }
-        const amount = money(Math.min(scheme.monthlyAmount, remaining));
+        const amount = offset === count - 1
+            ? money(remaining)
+            : money(Math.min(scheme.monthlyAmount, remaining));
+        if (amount <= 0) {
+            throw new ChitError("The scheme amount is too small for the selected tenure.", 400);
+        }
         installments.push({
             dueDate,
             amount,
@@ -83,15 +111,16 @@ function installmentsFor(scheme: ChitScheme): ChitInstallment[] {
             paymentHistory: [],
         });
         remaining = money(remaining - amount);
-        offset += 1;
     }
+    if (remaining !== 0) throw new ChitError("Installment amounts do not cover the full scheme amount.", 400);
     return installments;
 }
 
 export class ChitService {
     constructor(
         private repo = new ChitRepository(),
-        private notificationService = new NotificationService()
+        private notificationService = new NotificationService(),
+        private configRepo = new AdminConfigRepo()
     ) { }
 
     async createScheme(input: CreateChitInput) {
@@ -106,14 +135,12 @@ export class ChitService {
         }
         const name = input.name.trim();
         if (!name) throw new ChitError("Scheme name is required.", 400);
+        if (input.addOn !== undefined && (typeof input.addOn !== "string" || input.addOn.length > 160)) throw new ChitError("Add-on text must be at most 160 characters.", 400);
         if (!Number.isFinite(input.packageAmount) || input.packageAmount <= 0) {
             throw new ChitError("Package amount must be greater than zero.", 400);
         }
-        if (!Number.isFinite(input.monthlyAmount) || input.monthlyAmount <= 0) {
-            throw new ChitError("Monthly installment must be greater than zero.", 400);
-        }
-        if (money(input.monthlyAmount) <= 0) {
-            throw new ChitError("Monthly installment must be at least ₹0.01.", 400);
+        if (!Number.isInteger(input.tenureMonths) || input.tenureMonths < 1 || input.tenureMonths > 12) {
+            throw new ChitError("Tenure must be between 1 and 12 months.", 400);
         }
         if (!["flat", "percentage"].includes(input.discountType)) {
             throw new ChitError("Discount type must be flat or percentage.", 400);
@@ -127,32 +154,16 @@ export class ChitService {
         if (input.discountType === "flat" && input.discountValue > input.packageAmount) {
             throw new ChitError("Flat discount cannot exceed the package amount.", 400);
         }
-        for (const [label, value] of [
-            ["Join deadline", input.joinDeadline],
-            ["Payment start date", input.startDate],
-            ["Payment end date", input.endDate],
-            ["Reminder date", input.reminderDate],
-        ]) {
-            if (!isDate(value)) throw new ChitError(`${label} must be a valid date.`, 400);
+        if (!isDate(input.startDate)) {
+            throw new ChitError("Payment start date must be a valid date.", 400);
         }
-        const today = todayInIndia();
-        if (input.joinDeadline < today) {
-            throw new ChitError("Join deadline must be today or later.", 400);
+        const joinDeadline = lastDayOfCurrentMonth();
+        if (input.startDate <= joinDeadline) {
+            throw new ChitError("Payment start date must be after this month's join deadline.", 400);
         }
-        if (input.startDate <= today) {
-            throw new ChitError("Payment start date must be after today so members can join before payments begin.", 400);
-        }
-        if (input.joinDeadline >= input.startDate) {
-            throw new ChitError("Join deadline must be before the payment start date.", 400);
-        }
-        if (input.endDate < input.startDate) {
-            throw new ChitError("Payment end date must be on or after the payment start date.", 400);
-        }
-        if (input.reminderDate < input.startDate) {
-            throw new ChitError("Reminder date must be on or after the payment start date.", 400);
-        }
-        if (input.reminderDate <= input.joinDeadline || input.reminderDate > input.endDate) {
-            throw new ChitError("Reminder date must be after the join deadline and on or before the payment end date.", 400);
+        const startDay = Number(input.startDate.slice(-2));
+        if (startDay > 2) {
+            throw new ChitError("Payment start date must be on the 1st or 2nd so the reminder can be sent before payment is due.", 400);
         }
 
         const discountAmount = input.discountType === "flat"
@@ -162,6 +173,13 @@ export class ChitService {
         if (payableAmount <= 0) {
             throw new ChitError("The discounted payable amount must be greater than zero.", 400);
         }
+        if (payableAmount < input.tenureMonths / 100) {
+            throw new ChitError("The discounted payable amount is too small to cover at least one paisa per month for the selected tenure.", 400);
+        }
+
+        const monthlyAmount = Math.floor((payableAmount / input.tenureMonths + Number.EPSILON) * 100) / 100;
+        const endDate = addMonthsOnFifth(input.startDate, input.tenureMonths - 1);
+        const reminderDate = `${input.startDate.slice(0, 7)}-03`;
 
         const now = new Date().toISOString();
         const scheme: ChitScheme = {
@@ -172,15 +190,17 @@ export class ChitService {
             ...(input.description?.trim()
                 ? { description: input.description.trim() }
                 : {}),
+            ...(input.addOn?.trim() ? { addOn: input.addOn.trim() } : {}),
             packageAmount: money(input.packageAmount),
             discountType: input.discountType,
             discountValue: money(input.discountValue),
             payableAmount,
-            monthlyAmount: money(input.monthlyAmount),
-            joinDeadline: input.joinDeadline,
+            tenureMonths: input.tenureMonths,
+            monthlyAmount,
+            joinDeadline,
             startDate: input.startDate,
-            endDate: input.endDate,
-            reminderDate: input.reminderDate,
+            endDate,
+            reminderDate,
             createdAt: now,
             updatedAt: now,
         };
@@ -203,7 +223,7 @@ export class ChitService {
             .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
     }
 
-    async joinScheme(chitId: string, userId: string) {
+    async joinScheme(chitId: string, userId: string, quantity = 1) {
         const scheme = await this.repo.getScheme(chitId);
         if (!scheme) throw new ChitError("Scheme not found.", 404);
         const today = todayInIndia();
@@ -213,6 +233,7 @@ export class ChitService {
         if (today > scheme.endDate) {
             throw new ChitError("This scheme is no longer available to join.", 409);
         }
+        if (!Number.isSafeInteger(quantity) || quantity < 1) throw new ChitError("Quantity must be a positive whole number.", 400);
         const existing = await this.repo.getMember(chitId, userId);
         if (existing) throw new ChitError("You have already joined this scheme.", 409);
         const user = await this.repo.getUser(userId);
@@ -231,9 +252,10 @@ export class ChitService {
                 ? { email: user.email }
                 : {}),
             joinedAt: now,
-            payableAmount: scheme.payableAmount,
+            quantity,
+            payableAmount: money(scheme.payableAmount * quantity),
             totalPaid: 0,
-            installments: installmentsFor(scheme),
+            installments: installmentsFor({ ...scheme, payableAmount: money(scheme.payableAmount * quantity), monthlyAmount: money(scheme.monthlyAmount * quantity) }),
             version: 1,
             updatedAt: now,
         });
@@ -259,10 +281,13 @@ export class ChitService {
     async recordPayment(
         chitId: string,
         userId: string,
-        input: { dueDate: string; amount: number; note?: string },
+        input: { dueDate: string; amount: number; note?: string; receivedDate?: string; paidIntoAccountId?: string },
         adminId: string
     ) {
         if (!isDate(input.dueDate)) throw new ChitError("A valid installment due date is required.", 400);
+        if (!isDate(input.receivedDate ?? "")) throw new ChitError("A valid payment received date is required.", 400);
+        if ((input.receivedDate ?? "") > todayInIndia()) throw new ChitError("Payment received date cannot be in the future.", 400);
+        if (typeof input.paidIntoAccountId !== "string" || !input.paidIntoAccountId.trim()) throw new ChitError("Select an active payment account.", 400);
         if (!Number.isFinite(input.amount) || input.amount <= 0) {
             throw new ChitError("Payment amount must be greater than zero.", 400);
         }
@@ -277,6 +302,10 @@ export class ChitService {
         }
         const member = await this.repo.getMember(chitId, userId);
         if (!member) throw new ChitError("Scheme member not found.", 404);
+        const config = await this.configRepo.getGlobalConfig();
+        const account = (config?.paymentAccounts ?? []).find((item: any) => item.id === input.paidIntoAccountId && item.isActive !== false);
+        if (!account) throw new ChitError("The selected payment account is no longer active. Refresh and choose an active account.", 409);
+        const paidIntoAccount = account.name || account.bankName || account.upiId || account.accountNumber || account.id;
         const installmentIndex = member.installments.findIndex(
             (item) => item.dueDate === input.dueDate
         );
@@ -284,6 +313,9 @@ export class ChitService {
 
         const installment = member.installments[installmentIndex];
         const outstanding = money(installment.amount - installment.paidAmount);
+        if (installment.status === "paid") throw new ChitError("This month's installment already has a payment record.", 409);
+        if (input.dueDate.slice(0, 7) > todayInIndia().slice(0, 7)) throw new ChitError("Only the current or an overdue installment can be recorded.", 409);
+        if (money(input.amount) !== outstanding) throw new ChitError("Record the full installment amount in one payment.", 400);
         if (input.amount > outstanding) {
             throw new ChitError(`Payment cannot exceed the outstanding installment amount of ₹${outstanding}.`, 400);
         }
@@ -301,32 +333,53 @@ export class ChitService {
                 paymentHistory: [...item.paymentHistory, {
                     amount: money(input.amount),
                     receivedAt: now,
+                    receivedDate: input.receivedDate,
                     receivedBy: adminId,
+                    ...(input.paidIntoAccountId ? { paidIntoAccountId: input.paidIntoAccountId } : {}),
+                    paidIntoAccount: String(paidIntoAccount),
                     ...(input.note?.trim() ? { note: input.note.trim() } : {}),
                 }],
             }
             : item
         );
-        return this.repo.updateMemberPayments({
-            ...member,
-            installments,
-            totalPaid: money(member.totalPaid + input.amount),
-            updatedAt: now,
-        }, member.version);
+        const complete = installments.every(
+            (item) => item.status === "paid" && item.paidAmount >= item.amount
+        );
+        const scheme = complete
+            ? await this.repo.getScheme(chitId)
+            : null;
+        if (complete && !scheme) {
+            throw new ChitError("Scheme not found.", 404);
+        }
+        const payoutAmount = scheme ? scheme.packageAmount * (member.quantity ?? 1) : undefined;
+        return this.repo.updateMemberPayments(
+            {
+                ...member,
+                installments,
+                totalPaid: money(member.totalPaid + input.amount),
+                updatedAt: now,
+            },
+            member.version,
+            payoutAmount
+        );
     }
 
     async sendScheduledReminders() {
         const today = todayInIndia();
+        if (today.slice(-2) !== "03") return [];
+        const reminderMonth = today.slice(0, 7);
         const schemes = await this.repo.listSchemes();
         const results: { chitId: string; notified: number }[] = [];
 
         for (const scheme of schemes) {
-            if (scheme.reminderDate > today) continue;
+            if (scheme.startDate.slice(0, 7) > reminderMonth || scheme.endDate.slice(0, 7) < reminderMonth) continue;
             const members = await this.repo.listMembers(scheme.chitId);
             let notified = 0;
             for (const member of members) {
-                if (member.reminderSentAt) continue;
-                const outstanding = money(member.payableAmount - member.totalPaid);
+                if (member.reminderSentMonth === reminderMonth) continue;
+                const installment = member.installments.find((item) => item.dueDate.slice(0, 7) === reminderMonth);
+                if (!installment || installment.status === "paid") continue;
+                const outstanding = money(installment.amount - installment.paidAmount);
                 if (outstanding <= 0) continue;
                 const sent = await this.notificationService.send({
                     email: member.email,
@@ -335,12 +388,7 @@ export class ChitService {
                     message:
                         `Reminder for ${scheme.name}: ₹${outstanding.toFixed(2)} remains ` +
                         `in your chit scheme. Please contact us to make your payment.`,
-                    smsTemplateId: process.env.CHIT_REMINDER_TID || "",
-                    smsVariables: {
-                        SCHEMENAME: scheme.name,
-                        AMOUNT: outstanding.toFixed(2),
-                    },
-                    smsFeature: "chitReminder",
+                    disableSms: true,
                 });
                 if (!sent.emailSent && !sent.smsSent) {
                     continue;
@@ -348,6 +396,7 @@ export class ChitService {
                 await this.repo.markMemberReminderSent(
                     scheme.chitId,
                     member.userId,
+                    reminderMonth,
                     new Date().toISOString()
                 );
                 notified += 1;

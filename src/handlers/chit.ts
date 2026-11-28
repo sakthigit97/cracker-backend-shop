@@ -29,9 +29,12 @@ function failure(error: unknown) {
         typeof error === "object" &&
         error !== null &&
         "name" in error &&
-        error.name === "ConditionalCheckFailedException"
+        (error.name === "ConditionalCheckFailedException" ||
+            error.name === "TransactionCanceledException")
     ) {
-        return response(409, { message: "This record changed or already exists. Refresh and try again." });
+        return response(409, {
+            message: "The payment or chit balance changed. Refresh and try again.",
+        });
     }
     console.error("Chit request failed", error);
     return response(500, { message: "Unable to complete the chit request." });
@@ -63,11 +66,9 @@ export const createScheme = async (event: any) => {
             packageAmount: Number(body.packageAmount),
             discountType: body.discountType,
             discountValue: Number(body.discountValue),
-            monthlyAmount: Number(body.monthlyAmount),
-            joinDeadline: body.joinDeadline,
+            tenureMonths: Number(body.tenureMonths),
             startDate: body.startDate,
-            endDate: body.endDate,
-            reminderDate: body.reminderDate,
+            addOn: body.addOn,
         });
         return response(201, scheme);
     } catch (error) {
@@ -98,7 +99,8 @@ export const joinScheme = async (event: any) => {
         const { userId } = requireRole(event, "user");
         const chitId = event.pathParameters?.chitId;
         if (!chitId) throw new ChitError("Scheme ID is required.", 400);
-        return response(201, await service.joinScheme(chitId, userId));
+        const body = parseBody(event);
+        return response(201, await service.joinScheme(chitId, userId, Number(body.quantity ?? 1)));
     } catch (error) {
         return failure(error);
     }
@@ -139,6 +141,8 @@ export const recordPayment = async (event: any) => {
                 dueDate: body.dueDate,
                 amount: Number(body.amount),
                 note: body.note,
+                receivedDate: body.receivedDate,
+                paidIntoAccountId: body.paidIntoAccountId,
             },
             adminId
         );
