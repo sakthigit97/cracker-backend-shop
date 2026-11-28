@@ -179,14 +179,15 @@ export class ChitRepository {
     async markMemberReminderSent(
         chitId: string,
         userId: string,
+        month: string,
         sentAt: string
     ) {
         await ddb.send(new UpdateCommand({
             TableName: CHITS_TABLE,
             Key: { chitId, recordId: `MEMBER#${userId}` },
-            UpdateExpression: "SET reminderSentAt = :sentAt",
-            ConditionExpression: "attribute_not_exists(reminderSentAt)",
-            ExpressionAttributeValues: { ":sentAt": sentAt },
+            UpdateExpression: "SET reminderSentAt = :sentAt, reminderSentMonth = :month",
+            ConditionExpression: "attribute_not_exists(reminderSentMonth) OR reminderSentMonth <> :month",
+            ExpressionAttributeValues: { ":sentAt": sentAt, ":month": month },
         }));
     }
 }

@@ -4104,7 +4104,7 @@ var AdminConfigService = class {
         isPaymentEnabled: false,
         isEmailEnabled: false,
         isSmsEnabled: false,
-        isChitReminderSMSEnabled: false,
+        isChitReminderWhatsAppEnabled: false,
         maintenanceMode: false,
         sliderImages: []
       };

@@ -5,223 +5,223 @@
     "BulkAdjustOrderLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-bulkAdjustOrder"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-bulkAdjustOrder"
       }
     },
     "ApplyOrderDiscountLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-applyOrderDiscount"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-applyOrderDiscount"
       }
     },
     "AdminRestoreProductsDiscountsLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminRestoreProductsDiscounts"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminRestoreProductsDiscounts"
       }
     },
     "AdminInvoicePresignLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminInvoicePresign"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminInvoicePresign"
       }
     },
     "OrderInvoiceLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-orderInvoice"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-orderInvoice"
       }
     },
     "AdminRefreshOrderAmountLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminRefreshOrderAmount"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminRefreshOrderAmount"
       }
     },
     "AdminCreateComboPackageLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminCreateComboPackage"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminCreateComboPackage"
       }
     },
     "AdminGetComboPackagesLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminGetComboPackages"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminGetComboPackages"
       }
     },
     "AdminGetComboPackageLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminGetComboPackage"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminGetComboPackage"
       }
     },
     "AdminUpdateComboPackageLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminUpdateComboPackage"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminUpdateComboPackage"
       }
     },
     "AdminAccountCreditReportLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminAccountCreditReport"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminAccountCreditReport"
       }
     },
     "AdminBulkAccountCreditReportLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminBulkAccountCreditReport"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminBulkAccountCreditReport"
       }
     },
     "AdminBulkSalesReportLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminBulkSalesReport"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminBulkSalesReport"
       }
     },
     "AdminBulkUpdateAddressLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminBulkUpdateAddress"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminBulkUpdateAddress"
       }
     },
     "AdminUpdateOrderAddressLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminUpdateOrderAddress"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminUpdateOrderAddress"
       }
     },
     "AdminDeleteComboPackageLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminDeleteComboPackage"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminDeleteComboPackage"
       }
     },
     "GetUserByMobileLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-getUserByMobile"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-getUserByMobile"
       }
     },
     "AdminApplyChitBalanceLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminApplyChitBalance"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminApplyChitBalance"
       }
     },
     "AdminRevertChitBalanceLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminRevertChitBalance"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminRevertChitBalance"
       }
     },
     "CreateFlashSaleLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-createFlashSale"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-createFlashSale"
       }
     },
     "ListFlashSalesLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-listFlashSales"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-listFlashSales"
       }
     },
     "GetFlashSaleLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-getFlashSale"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-getFlashSale"
       }
     },
     "UpdateFlashSaleLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-updateFlashSale"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-updateFlashSale"
       }
     },
     "CancelFlashSaleLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-cancelFlashSale"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-cancelFlashSale"
       }
     },
     "AdminFlashSalePresignLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminFlashSalePresign"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminFlashSalePresign"
       }
     },
     "FlashSaleSchedulerLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-flashSaleScheduler"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-flashSaleScheduler"
       }
     },
     "GetActiveFlashSalesLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-getActiveFlashSales"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-getActiveFlashSales"
       }
     },
     "AdminGetComboProductNamesLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-adminGetComboProductNames"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-adminGetComboProductNames"
       }
     },
     "CartCleanupLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-cartCleanup"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-cartCleanup"
       }
     },
     "CreateChitSchemeLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-createChitScheme"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-createChitScheme"
       }
     },
     "ListChitSchemesLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-listChitSchemes"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-listChitSchemes"
       }
     },
     "ListAvailableChitSchemesLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-listAvailableChitSchemes"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-listAvailableChitSchemes"
       }
     },
     "JoinChitSchemeLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-joinChitScheme"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-joinChitScheme"
       }
     },
     "ListMyChitSchemesLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-listMyChitSchemes"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-listMyChitSchemes"
       }
     },
     "ListChitMembersLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-listChitMembers"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-listChitMembers"
       }
     },
     "RecordChitPaymentLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-recordChitPayment"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-recordChitPayment"
       }
     },
     "ChitReminderSchedulerLogGroup": {
       "Type": "AWS::Logs::LogGroup",
       "Properties": {
-        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-prod-chitReminderScheduler"
+        "LogGroupName": "/aws/lambda/sivakassi-pyropark-shop-v2-dev-chitReminderScheduler"
       }
     },
     "IamRoleLambdaExecution": {
@@ -250,7 +250,7 @@
                 "-",
                 [
                   "sivakassi-pyropark-shop-v2",
-                  "prod",
+                  "dev",
                   "lambda"
                 ]
               ]
@@ -267,7 +267,7 @@
                   ],
                   "Resource": [
                     {
-                      "Fn::Sub": "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/sivakassi-pyropark-shop-v2-prod*:*"
+                      "Fn::Sub": "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/sivakassi-pyropark-shop-v2-dev*:*"
                     }
                   ]
                 },
@@ -278,7 +278,7 @@
                   ],
                   "Resource": [
                     {
-                      "Fn::Sub": "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/sivakassi-pyropark-shop-v2-prod*:*:*"
+                      "Fn::Sub": "arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/sivakassi-pyropark-shop-v2-dev*:*:*"
                     }
                   ]
                 },
@@ -295,27 +295,27 @@
                     "dynamodb:BatchWriteItem"
                   ],
                   "Resource": [
-                    "arn:aws:dynamodb:us-east-1:*:table/Users-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Users-prod/index/*",
-                    "arn:aws:dynamodb:us-east-1:*:table/Products-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Products-prod/index/*",
-                    "arn:aws:dynamodb:us-east-1:*:table/Categories-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Brands-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Discounts-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Carts-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Orders-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Orders-prod/index/*",
-                    "arn:aws:dynamodb:us-east-1:*:table/BulkOrders-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/BulkOrders-prod/index/*",
-                    "arn:aws:dynamodb:us-east-1:*:table/AdminConfig-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/ContactUs-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/OtpTable-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Coupons-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/AdminCodes-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/FlashSales-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/FlashSales-prod/index/*",
-                    "arn:aws:dynamodb:us-east-1:*:table/Chits-prod",
-                    "arn:aws:dynamodb:us-east-1:*:table/Chits-prod/index/*"
+                    "arn:aws:dynamodb:ap-south-1:*:table/Users-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Users-dev/index/*",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Products-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Products-dev/index/*",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Categories-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Brands-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Discounts-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Carts-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Orders-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Orders-dev/index/*",
+                    "arn:aws:dynamodb:ap-south-1:*:table/BulkOrders-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/BulkOrders-dev/index/*",
+                    "arn:aws:dynamodb:ap-south-1:*:table/AdminConfig-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/ContactUs-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/OtpTable-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Coupons-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/AdminCodes-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/FlashSales-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/FlashSales-dev/index/*",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Chits-dev",
+                    "arn:aws:dynamodb:ap-south-1:*:table/Chits-dev/index/*"
                   ]
                 },
                 {
@@ -323,7 +323,7 @@
                   "Action": [
                     "s3:ListBucket"
                   ],
-                  "Resource": "arn:aws:s3:::sivakasi-pyropark-424006471348-prod"
+                  "Resource": "arn:aws:s3:::sivakasi-pyropark-424006471348-dev"
                 },
                 {
                   "Effect": "Allow",
@@ -333,14 +333,14 @@
                     "s3:DeleteObject"
                   ],
                   "Resource": [
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/products/*",
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/imports/*",
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/brands/*",
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/categories/*",
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/config/*",
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/templates/*",
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/invoices/*",
-                    "arn:aws:s3:::sivakasi-pyropark-424006471348-prod/flash-sales/*"
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/products/*",
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/imports/*",
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/brands/*",
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/categories/*",
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/config/*",
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/templates/*",
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/invoices/*",
+                    "arn:aws:s3:::sivakasi-pyropark-424006471348-dev/flash-sales/*"
                   ]
                 }
               ]
@@ -353,7 +353,7 @@
             "-",
             [
               "sivakassi-pyropark-shop-v2",
-              "prod",
+              "dev",
               {
                 "Ref": "AWS::Region"
               },
@@ -367,37 +367,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/bulkOrderAdjust.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-bulkAdjustOrder",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-bulkAdjustOrder",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -408,10 +407,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -430,37 +429,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/orderDiscount.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-applyOrderDiscount",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-applyOrderDiscount",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -471,10 +469,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -493,37 +491,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminRestoreProductDiscount.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminRestoreProductsDiscounts",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminRestoreProductsDiscounts",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -534,10 +531,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -556,37 +553,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminInvoicePresign.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminInvoicePresign",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminInvoicePresign",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -597,10 +593,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -619,37 +615,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/orderInvoice.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-orderInvoice",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-orderInvoice",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -660,10 +655,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -682,37 +677,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminRefreshOrderAmount.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminRefreshOrderAmount",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminRefreshOrderAmount",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -723,10 +717,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -745,37 +739,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminCreateComboPackage.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminCreateComboPackage",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminCreateComboPackage",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -786,10 +779,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -808,37 +801,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminGetComboPackages.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminGetComboPackages",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminGetComboPackages",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -849,10 +841,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -871,37 +863,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminGetComboPackage.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminGetComboPackage",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminGetComboPackage",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -912,10 +903,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -934,37 +925,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminUpdateComboPackage.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminUpdateComboPackage",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminUpdateComboPackage",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -975,10 +965,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -997,37 +987,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminAccountCreditReport.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminAccountCreditReport",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminAccountCreditReport",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1038,10 +1027,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1060,37 +1049,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminBulkAccountCreditReport.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminBulkAccountCreditReport",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminBulkAccountCreditReport",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1101,10 +1089,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1123,37 +1111,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminBulkSalesReport.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminBulkSalesReport",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminBulkSalesReport",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1164,10 +1151,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1186,37 +1173,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminUpdateBulkOrderAddress.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminBulkUpdateAddress",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminBulkUpdateAddress",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1227,10 +1213,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1249,37 +1235,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminUpdateOrderAddress.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminUpdateOrderAddress",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminUpdateOrderAddress",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1290,10 +1275,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1312,37 +1297,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminDeleteComboPackage.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminDeleteComboPackage",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminDeleteComboPackage",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1353,10 +1337,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1375,37 +1359,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/getUserByMobile.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-getUserByMobile",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-getUserByMobile",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1416,10 +1399,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1438,37 +1421,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminApplyChitBalance.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminApplyChitBalance",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminApplyChitBalance",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1479,10 +1461,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1501,37 +1483,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminRevertChitBalance.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminRevertChitBalance",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminRevertChitBalance",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1542,10 +1523,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1564,37 +1545,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/flashSale.createHandler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-createFlashSale",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-createFlashSale",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1605,10 +1585,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1627,37 +1607,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/flashSale.listHandler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-listFlashSales",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-listFlashSales",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1668,10 +1647,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1690,37 +1669,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/flashSale.getHandler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-getFlashSale",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-getFlashSale",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1731,10 +1709,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1753,37 +1731,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/flashSale.updateHandler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-updateFlashSale",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-updateFlashSale",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1794,10 +1771,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1816,37 +1793,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/flashSale.cancelHandler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-cancelFlashSale",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-cancelFlashSale",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1857,10 +1833,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1879,37 +1855,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/flashSalePresign.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminFlashSalePresign",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminFlashSalePresign",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1920,10 +1895,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -1942,37 +1917,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/flashSaleScheduler.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-flashSaleScheduler",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-flashSaleScheduler",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -1983,10 +1957,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2005,37 +1979,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/getActiveFlashSales.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-getActiveFlashSales",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-getActiveFlashSales",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2046,10 +2019,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2068,37 +2041,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/adminGetComboProductNames.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-adminGetComboProductNames",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-adminGetComboProductNames",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2109,10 +2081,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2131,37 +2103,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/cartCleanup.handler",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-cartCleanup",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-cartCleanup",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2172,10 +2143,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2194,37 +2165,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.createScheme",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-createChitScheme",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-createChitScheme",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2235,10 +2205,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2257,37 +2227,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.listSchemes",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-listChitSchemes",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-listChitSchemes",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2298,10 +2267,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2320,37 +2289,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.listAvailableSchemes",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-listAvailableChitSchemes",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-listAvailableChitSchemes",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2361,10 +2329,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2383,37 +2351,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.joinScheme",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-joinChitScheme",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-joinChitScheme",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2424,10 +2391,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2446,37 +2413,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.listMySchemes",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-listMyChitSchemes",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-listMyChitSchemes",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2487,10 +2453,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2509,37 +2475,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.listMembers",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-listChitMembers",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-listChitMembers",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2550,10 +2515,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2572,37 +2537,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.recordPayment",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-recordChitPayment",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-recordChitPayment",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2613,10 +2577,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2635,37 +2599,36 @@
       "Type": "AWS::Lambda::Function",
       "Properties": {
         "Code": {
-          "S3Bucket": "serverless-framework-deployments-us-east-1-a1623934-ec67",
-          "S3Key": "serverless/sivakassi-pyropark-shop-v2/prod/1792938384809-2026-10-25T14:26:24.809Z/sivakassi-pyropark-shop-v2.zip"
+          "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
+          "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1795849333389-2026-11-28T07:02:13.389Z/sivakassi-pyropark-shop-v2.zip"
         },
         "Handler": "src/handlers/chit.sendScheduledReminders",
         "Runtime": "nodejs24.x",
-        "FunctionName": "sivakassi-pyropark-shop-v2-prod-chitReminderScheduler",
+        "FunctionName": "sivakassi-pyropark-shop-v2-dev-chitReminderScheduler",
         "MemorySize": 1024,
         "Timeout": 60,
         "Environment": {
           "Variables": {
             "JWT_SECRET": "a8F3kL9xQ2vM7nR4tY6pW1zC5sD8hJ0uE3gB9iN6oV4qX7mK2",
-            "CART_TABLE": "Carts-prod",
-            "PRODUCTS_TABLE": "Products-prod",
-            "ORDERS_TABLE": "Orders-prod",
-            "BULK_ORDERS_TABLE": "BulkOrders-prod",
-            "BRAND_TABLE": "Brands-prod",
-            "CATEGORY_TABLE": "Categories-prod",
-            "USERS_TABLE": "Users-prod",
-            "ADMIN_CONFIG_TABLE": "AdminConfig-prod",
-            "DISCOUNT_TABLE": "Discounts-prod",
-            "CONTACT_TABLE": "ContactUs-prod",
-            "COUPONS_TABLE": "Coupons-prod",
-            "OTP_TABLE": "OtpTable-prod",
-            "ADMIN_CODES_TABLE": "AdminCodes-prod",
-            "FLASH_SALES_TABLE": "FlashSales-prod",
-            "CHITS_TABLE": "Chits-prod",
+            "CART_TABLE": "Carts-dev",
+            "PRODUCTS_TABLE": "Products-dev",
+            "ORDERS_TABLE": "Orders-dev",
+            "BULK_ORDERS_TABLE": "BulkOrders-dev",
+            "BRAND_TABLE": "Brands-dev",
+            "CATEGORY_TABLE": "Categories-dev",
+            "USERS_TABLE": "Users-dev",
+            "ADMIN_CONFIG_TABLE": "AdminConfig-dev",
+            "DISCOUNT_TABLE": "Discounts-dev",
+            "CONTACT_TABLE": "ContactUs-dev",
+            "COUPONS_TABLE": "Coupons-dev",
+            "OTP_TABLE": "OtpTable-dev",
+            "ADMIN_CODES_TABLE": "AdminCodes-dev",
+            "FLASH_SALES_TABLE": "FlashSales-dev",
+            "CHITS_TABLE": "Chits-dev",
             "OTP_TEMPLATE_ID": "6a3763c49f9c731319056313",
             "CONFIRM_ORDER_TID": "6a395d8f4b2902461708e102",
             "ORDER_SUBMIT_TID": "6a395d0d69a88cfd4f0186f2",
             "PAYMENT_CONFIRM_TID": "6a3a014e776d690f4104d462",
-            "CHIT_REMINDER_TID": "",
             "CART_UPDATED_TID": "6a395e506ca224854303c222",
             "ORDER_DISPATCHED_TID": "6a37661e93ca0ddfe209c066",
             "MSG91_ESTIMATE_TEMPLATE": "order_estimate",
@@ -2676,10 +2639,10 @@
             "MSG91_AUTH_KEY": "502387AoWEhRSU6w9S69c77cebP1",
             "RECAPTCHA_SECRET": "6Ld4itMsAAAAAJYbXNZcCsZDr7wYLLVgeBZPWYhh",
             "MAX_AI_PRODUCT_QTY": "10",
-            "BUCKET_NAME": "sivakasi-pyropark-424006471348-prod",
+            "BUCKET_NAME": "sivakasi-pyropark-424006471348-dev",
             "CLOUDFRONT_DOMAIN": "dyg4a25xn0t4n.cloudfront.net",
             "DISTRIBUTION_ID": "EKBXVKHZI610H",
-            "STAGE": "prod",
+            "STAGE": "dev",
             "NODE_OPTIONS": "--enable-source-maps"
           }
         },
@@ -2771,7 +2734,7 @@
     "HttpApi": {
       "Type": "AWS::ApiGatewayV2::Api",
       "Properties": {
-        "Name": "prod-sivakassi-pyropark-shop-v2",
+        "Name": "dev-sivakassi-pyropark-shop-v2",
         "ProtocolType": "HTTP",
         "CorsConfiguration": {
           "AllowHeaders": [
@@ -5462,7 +5425,7 @@
     "ChitsTable": {
       "Type": "AWS::DynamoDB::Table",
       "Properties": {
-        "TableName": "Chits-prod",
+        "TableName": "Chits-dev",
         "BillingMode": "PAY_PER_REQUEST",
         "AttributeDefinitions": [
           {
@@ -5515,7 +5478,7 @@
     "FlashSalesTable": {
       "Type": "AWS::DynamoDB::Table",
       "Properties": {
-        "TableName": "FlashSales-prod",
+        "TableName": "FlashSales-dev",
         "BillingMode": "PAY_PER_REQUEST",
         "AttributeDefinitions": [
           {
@@ -5584,9 +5547,9 @@
   },
   "Outputs": {
     "ServerlessDeploymentBucketName": {
-      "Value": "serverless-framework-deployments-us-east-1-a1623934-ec67",
+      "Value": "serverless-framework-deployments-ap-south-1-05523700-d247",
       "Export": {
-        "Name": "sls-sivakassi-pyropark-shop-v2-prod-ServerlessDeploymentBucketName"
+        "Name": "sls-sivakassi-pyropark-shop-v2-dev-ServerlessDeploymentBucketName"
       }
     },
     "HttpApiId": {
@@ -5595,7 +5558,7 @@
         "Ref": "HttpApi"
       },
       "Export": {
-        "Name": "sls-sivakassi-pyropark-shop-v2-prod-HttpApiId"
+        "Name": "sls-sivakassi-pyropark-shop-v2-dev-HttpApiId"
       }
     },
     "HttpApiUrl": {
@@ -5620,7 +5583,7 @@
         ]
       },
       "Export": {
-        "Name": "sls-sivakassi-pyropark-shop-v2-prod-HttpApiUrl"
+        "Name": "sls-sivakassi-pyropark-shop-v2-dev-HttpApiUrl"
       }
     }
   }

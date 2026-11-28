@@ -37,16 +37,11 @@ export class NotificationService {
         message: string;
         smsTemplateId?: string;
         smsVariables?: Record<string, string | number>;
-        smsFeature?: "chitReminder";
+        disableSms?: boolean;
     }) {
         const config = await this.getConfig();
         const isEmailEnabled = config?.isEmailEnabled === true;
-        let isSmsEnabled = config?.isSmsEnabled === true;
-        if (input.smsFeature === "chitReminder") {
-            isSmsEnabled =
-                isSmsEnabled &&
-                config?.isChitReminderSMSEnabled === true;
-        }
+        const isSmsEnabled = config?.isSmsEnabled === true && input.disableSms !== true;
         let emailSent = false;
         let smsSent = false;
         if (isEmailEnabled && input.email) {
@@ -60,7 +55,7 @@ export class NotificationService {
         if (isSmsEnabled && input.phone) {
             if (!input.smsTemplateId) {
                 throw new Error(
-                    "CHIT_REMINDER_TID must be configured before chit reminder SMS is enabled."
+                    "An SMS template ID must be configured before SMS can be sent."
                 );
             }
             await this.smsService.send({

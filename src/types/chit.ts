@@ -9,6 +9,9 @@ export interface ChitInstallment {
         amount: number;
         receivedAt: string;
         receivedBy: string;
+        receivedDate?: string;
+        paidIntoAccountId?: string;
+        paidIntoAccount?: string;
         note?: string;
     }[];
 }
@@ -19,10 +22,12 @@ export interface ChitScheme {
     entityType: "SCHEME";
     name: string;
     description?: string;
+    addOn?: string;
     packageAmount: number;
     discountType: ChitDiscountType;
     discountValue: number;
     payableAmount: number;
+    tenureMonths?: number;
     monthlyAmount: number;
     joinDeadline: string;
     startDate: string;
@@ -42,10 +47,12 @@ export interface ChitMember {
     phone: string;
     email?: string;
     joinedAt: string;
+    quantity?: number;
     payableAmount: number;
     totalPaid: number;
     installments: ChitInstallment[];
     reminderSentAt?: string;
+    reminderSentMonth?: string;
     version: number;
     updatedAt: string;
 }
