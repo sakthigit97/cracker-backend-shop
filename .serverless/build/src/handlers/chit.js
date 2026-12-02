@@ -4333,12 +4333,62 @@ var AdminConfigService = class {
   }
 };
 
+// src/utils/whatsapp.service.ts
+var MSG91_WHATSAPP_URL = "https://control.msg91.com/api/v5/whatsapp/whatsapp-outbound-message/bulk";
+function recipientNumber(phone) {
+  const digits = phone.replace(/\D/g, "");
+  if (digits.length === 10) return `91${digits}`;
+  if (digits.length === 12 && digits.startsWith("91")) return digits;
+  throw new Error("The member phone number must be a valid Indian mobile number for WhatsApp reminders.");
+}
+var WhatsAppService = class {
+  async sendChitReminder(input) {
+    const authKey = process.env.MSG91_AUTH_KEY;
+    const integratedNumber = process.env.MSG91_WHATSAPP_NUMBER;
+    const templateName = process.env.MSG91_CHIT_REMINDER_TEMPLATE;
+    const languageCode = process.env.MSG91_WHATSAPP_LANGUAGE || "en";
+    if (!authKey || !integratedNumber || !templateName) {
+      throw new Error("MSG91 WhatsApp reminder settings are incomplete. Configure the auth key, sender number, and template name.");
+    }
+    const response2 = await fetch(MSG91_WHATSAPP_URL, {
+      method: "POST",
+      headers: { accept: "application/json", authkey: authKey, "content-type": "application/json" },
+      body: JSON.stringify({
+        integrated_number: integratedNumber,
+        content_type: "template",
+        payload: {
+          type: "template",
+          template: {
+            name: templateName,
+            language: { code: languageCode, policy: "deterministic" },
+            to_and_components: [{
+              to: [recipientNumber(input.to)],
+              components: {
+                body_1: { type: "text", value: input.dueMonth },
+                body_2: { type: "text", value: input.amount },
+                body_3: { type: "text", value: input.dueDate }
+              }
+            }]
+          }
+        }
+      })
+    });
+    const body = await response2.json().catch(() => null);
+    if (!response2.ok || body?.hasError === true || body?.status === "error") {
+      const detail = body?.message || JSON.stringify(body?.errors ?? "");
+      throw new Error(`MSG91 WhatsApp reminder failed (${response2.status}): ${detail || response2.statusText}`);
+    }
+    return body;
+  }
+};
+
 // src/utils/notification.service.ts
 var CACHE_TTL = 5 * 60 * 1e3;
 var NotificationService = class {
   constructor() {
     this.emailService = new EmailService();
     this.smsService = new SmsService();
+    this.whatsAppService = new WhatsAppService();
     this.configService = new AdminConfigService(
       new AdminConfigRepo()
     );
@@ -4358,6 +4408,7 @@ var NotificationService = class {
     const isSmsEnabled = config?.isSmsEnabled === true && input.disableSms !== true;
     let emailSent = false;
     let smsSent = false;
+    let whatsAppSent = false;
     if (isEmailEnabled && input.email) {
       await this.emailService.send({
         to: input.email,
@@ -4379,7 +4430,11 @@ var NotificationService = class {
       });
       smsSent = true;
     }
-    return { success: true, emailSent, smsSent };
+    if (input.chitReminder && config?.isChitReminderWhatsAppEnabled === true && input.phone) {
+      await this.whatsAppService.sendChitReminder({ to: input.phone, ...input.chitReminder });
+      whatsAppSent = true;
+    }
+    return { success: true, emailSent, smsSent, whatsAppSent };
   }
 };
 
@@ -4416,24 +4471,23 @@ function addMonthsOnFifth(dateString, months) {
   const monthDate = addMonths(`${dateString.slice(0, 7)}-01`, months);
   return `${monthDate.slice(0, 7)}-05`;
 }
-function currentDateInIndia() {
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Asia/Kolkata",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit"
-  }).formatToParts(/* @__PURE__ */ new Date());
-  const datePart = (type) => parts.find((part) => part.type === type)?.value ?? "";
-  return `${datePart("year")}-${datePart("month")}-${datePart("day")}`;
-}
-function lastDayOfCurrentMonth() {
-  const today = currentDateInIndia();
-  const [year, month] = today.split("-").map(Number);
+function lastDayOfMonth(dateString) {
+  const [year, month] = dateString.split("-").map(Number);
   const day = new Date(Date.UTC(year, month, 0)).getUTCDate();
   return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
 }
 function money(value) {
   return Math.round((value + Number.EPSILON) * 100) / 100;
+}
+function wasPaidOnTime(installment) {
+  const receivedDate = installment.paymentHistory.map((payment) => payment.receivedDate ?? payment.receivedAt.slice(0, 10)).sort().at(-1);
+  return installment.status === "paid" && Boolean(receivedDate) && receivedDate <= installment.dueDate;
+}
+function finalDiscountIsEarned(member, receivedDate) {
+  const lastIndex = member.installments.length - 1;
+  return Boolean(
+    (member.discountAmount ?? 0) > 0 && member.installments.slice(0, lastIndex).every(wasPaidOnTime) && (!receivedDate || receivedDate <= member.installments[lastIndex]?.dueDate)
+  );
 }
 function installmentsFor(scheme) {
   const installments = [];
@@ -4443,7 +4497,7 @@ function installmentsFor(scheme) {
     throw new ChitError("The scheme must have between 1 and 600 monthly installments.", 400);
   }
   for (let offset = 0; offset < count; offset += 1) {
-    const dueDate = addMonthsOnFifth(scheme.startDate, offset);
+    const dueDate = offset === 0 ? lastDayOfMonth(scheme.startDate) : addMonthsOnFifth(scheme.startDate, offset);
     if (dueDate > scheme.endDate) {
       throw new ChitError(
         "The payment end date does not allow enough monthly installments to reach the scheme amount.",
@@ -4488,39 +4542,74 @@ var ChitService = class {
     if (!Number.isInteger(input.tenureMonths) || input.tenureMonths < 1 || input.tenureMonths > 12) {
       throw new ChitError("Tenure must be between 1 and 12 months.", 400);
     }
-    if (!["flat", "percentage"].includes(input.discountType)) {
+    const legacyDiscountType = input.discountType ?? "flat";
+    const legacyDiscountValue = input.discountValue ?? 0;
+    if (!["flat", "percentage"].includes(legacyDiscountType)) {
       throw new ChitError("Discount type must be flat or percentage.", 400);
     }
-    if (!Number.isFinite(input.discountValue) || input.discountValue < 0) {
+    if (!Number.isFinite(legacyDiscountValue) || legacyDiscountValue < 0) {
       throw new ChitError("Discount must be a valid non-negative amount.", 400);
     }
-    if (input.discountType === "percentage" && input.discountValue > 100) {
+    if (legacyDiscountType === "percentage" && legacyDiscountValue > 100) {
       throw new ChitError("Percentage discount cannot exceed 100%.", 400);
     }
-    if (input.discountType === "flat" && input.discountValue > input.packageAmount) {
+    if (legacyDiscountType === "flat" && legacyDiscountValue > input.packageAmount) {
       throw new ChitError("Flat discount cannot exceed the package amount.", 400);
     }
     if (!isDate(input.startDate)) {
       throw new ChitError("Payment start date must be a valid date.", 400);
     }
-    const joinDeadline = lastDayOfCurrentMonth();
-    if (input.startDate <= joinDeadline) {
-      throw new ChitError("Payment start date must be after this month's join deadline.", 400);
+    const joinDeadline = lastDayOfMonth(input.startDate);
+    let perks;
+    if (input.perks !== void 0) {
+      if (!Array.isArray(input.perks) || input.perks.length > 10) {
+        throw new ChitError("Add up to 10 perks to a scheme.", 400);
+      }
+      perks = input.perks.map((draft, index) => {
+        if (!draft || !["benefit", "discount"].includes(draft.kind)) {
+          throw new ChitError("Each perk must be either a benefit or a discount.", 400);
+        }
+        if (draft.kind === "benefit") {
+          const label = draft.label?.trim();
+          if (!label || label.length > 160) throw new ChitError("Text perks must contain 1 to 160 characters.", 400);
+          return { id: `benefit-${index + 1}`, label, kind: "benefit" };
+        }
+        const discountType = draft.discountType;
+        const discountValue = Number(draft.discountValue);
+        if (!discountType || !["flat", "percentage"].includes(discountType) || !Number.isFinite(discountValue) || discountValue <= 0) {
+          throw new ChitError("Discount perks need a valid flat or percentage value greater than zero.", 400);
+        }
+        if (discountType === "percentage" && discountValue >= 100) throw new ChitError("Percentage discounts must be less than 100%.", 400);
+        const discountAmount = discountType === "percentage" ? input.packageAmount * discountValue / 100 : discountValue;
+        if (discountAmount >= input.packageAmount) throw new ChitError("A discount perk must leave a positive payable amount.", 400);
+        const value = money(discountValue);
+        return {
+          id: `discount-${index + 1}`,
+          label: discountType === "percentage" ? `${value}% discount` : `\u20B9${value.toLocaleString("en-IN")} discount`,
+          kind: "discount",
+          discountType,
+          discountValue: value
+        };
+      });
+    } else {
+      const benefitLabels = input.addOn?.trim() ? [input.addOn.trim()] : [];
+      perks = benefitLabels.map((label, index) => ({ id: `benefit-${index + 1}`, label, kind: "benefit" }));
+      if (legacyDiscountValue > 0) {
+        const discountAmount = legacyDiscountType === "flat" ? legacyDiscountValue : input.packageAmount * legacyDiscountValue / 100;
+        if (discountAmount >= input.packageAmount) throw new ChitError("A discount perk must leave a positive payable amount.", 400);
+        perks.push({
+          id: "discount-legacy",
+          label: legacyDiscountType === "percentage" ? `${legacyDiscountValue}% discount` : `\u20B9${legacyDiscountValue.toLocaleString("en-IN")} discount`,
+          kind: "discount",
+          discountType: legacyDiscountType,
+          discountValue: money(legacyDiscountValue)
+        });
+      }
     }
-    const startDay = Number(input.startDate.slice(-2));
-    if (startDay > 2) {
-      throw new ChitError("Payment start date must be on the 1st or 2nd so the reminder can be sent before payment is due.", 400);
-    }
-    const discountAmount = input.discountType === "flat" ? input.discountValue : input.packageAmount * input.discountValue / 100;
-    const payableAmount = money(input.packageAmount - discountAmount);
-    if (payableAmount <= 0) {
-      throw new ChitError("The discounted payable amount must be greater than zero.", 400);
-    }
-    if (payableAmount < input.tenureMonths / 100) {
-      throw new ChitError("The discounted payable amount is too small to cover at least one paisa per month for the selected tenure.", 400);
-    }
+    const defaultDiscount = perks.find((perk) => perk.kind === "discount");
+    const payableAmount = money(input.packageAmount);
     const monthlyAmount = Math.floor((payableAmount / input.tenureMonths + Number.EPSILON) * 100) / 100;
-    const endDate = addMonthsOnFifth(input.startDate, input.tenureMonths - 1);
+    const endDate = input.tenureMonths === 1 ? joinDeadline : addMonthsOnFifth(input.startDate, input.tenureMonths - 1);
     const reminderDate = `${input.startDate.slice(0, 7)}-03`;
     const now = (/* @__PURE__ */ new Date()).toISOString();
     const scheme = {
@@ -4529,10 +4618,11 @@ var ChitService = class {
       entityType: "SCHEME",
       name,
       ...input.description?.trim() ? { description: input.description.trim() } : {},
-      ...input.addOn?.trim() ? { addOn: input.addOn.trim() } : {},
+      ...perks.find((perk) => perk.kind === "benefit") ? { addOn: perks.find((perk) => perk.kind === "benefit").label } : {},
+      perks,
       packageAmount: money(input.packageAmount),
-      discountType: input.discountType,
-      discountValue: money(input.discountValue),
+      discountType: defaultDiscount?.discountType ?? legacyDiscountType,
+      discountValue: defaultDiscount?.discountValue ?? money(legacyDiscountValue),
       payableAmount,
       tenureMonths: input.tenureMonths,
       monthlyAmount,
@@ -4555,11 +4645,11 @@ var ChitService = class {
   async listAdminSchemes() {
     return (await this.repo.listSchemes()).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
   }
-  async joinScheme(chitId, userId, quantity = 1) {
+  async joinScheme(chitId, userId, quantity = 1, perkId) {
     const scheme = await this.repo.getScheme(chitId);
     if (!scheme) throw new ChitError("Scheme not found.", 404);
     const today = todayInIndia();
-    if (today > scheme.joinDeadline || today >= scheme.startDate) {
+    if (today > scheme.joinDeadline) {
       throw new ChitError("The joining period for this scheme has closed.", 409);
     }
     if (today > scheme.endDate) {
@@ -4570,6 +4660,37 @@ var ChitService = class {
     if (existing) throw new ChitError("You have already joined this scheme.", 409);
     const user = await this.repo.getUser(userId);
     if (!user) throw new ChitError("User profile not found.", 404);
+    const configuredPerks = scheme.perks;
+    let selectedPerk;
+    let discountPerUnit = 0;
+    let payablePerUnit = scheme.payableAmount;
+    if (configuredPerks) {
+      if (configuredPerks.length === 1) {
+        selectedPerk = configuredPerks[0];
+      } else if (configuredPerks.length > 1) {
+        selectedPerk = configuredPerks.find((perk) => perk.id === perkId);
+        if (!selectedPerk) throw new ChitError("Choose one scheme perk before joining.", 400);
+      }
+      if (perkId && (!selectedPerk || selectedPerk.id !== perkId)) throw new ChitError("The selected scheme perk is not available.", 400);
+      if (selectedPerk?.kind === "discount") {
+        const discount = selectedPerk.discountType === "percentage" ? scheme.packageAmount * Number(selectedPerk.discountValue ?? 0) / 100 : Number(selectedPerk.discountValue ?? 0);
+        discountPerUnit = money(discount);
+        payablePerUnit = money(scheme.packageAmount);
+      } else {
+        payablePerUnit = scheme.packageAmount;
+      }
+    } else if (perkId) {
+      throw new ChitError("This scheme does not have selectable perks.", 400);
+    }
+    const totalPayable = money(payablePerUnit * quantity);
+    if (!Number.isFinite(totalPayable) || totalPayable <= 0 || totalPayable < (scheme.tenureMonths ?? 1) / 100) {
+      throw new ChitError("The selected perk makes the payable amount too small for this tenure.", 400);
+    }
+    const memberScheme = {
+      ...scheme,
+      payableAmount: totalPayable,
+      monthlyAmount: Math.floor((totalPayable / (scheme.tenureMonths ?? 1) + Number.EPSILON) * 100) / 100
+    };
     const now = (/* @__PURE__ */ new Date()).toISOString();
     return this.repo.createMember({
       chitId,
@@ -4582,9 +4703,11 @@ var ChitService = class {
       ...typeof user.email === "string" && user.email ? { email: user.email } : {},
       joinedAt: now,
       quantity,
-      payableAmount: money(scheme.payableAmount * quantity),
+      ...selectedPerk ? { selectedPerkId: selectedPerk.id, selectedPerkLabel: selectedPerk.label } : {},
+      ...discountPerUnit > 0 ? { discountAmount: money(discountPerUnit * quantity) } : {},
+      payableAmount: totalPayable,
       totalPaid: 0,
-      installments: installmentsFor({ ...scheme, payableAmount: money(scheme.payableAmount * quantity), monthlyAmount: money(scheme.monthlyAmount * quantity) }),
+      installments: installmentsFor(memberScheme),
       version: 1,
       updatedAt: now
     });
@@ -4629,7 +4752,9 @@ var ChitService = class {
     );
     if (installmentIndex < 0) throw new ChitError("Installment not found.", 404);
     const installment = member.installments[installmentIndex];
-    const outstanding = money(installment.amount - installment.paidAmount);
+    const discountEarned = installmentIndex === member.installments.length - 1 && finalDiscountIsEarned(member, input.receivedDate);
+    const discountApplied = discountEarned ? money(member.discountAmount ?? 0) : 0;
+    const outstanding = money(installment.amount - installment.paidAmount - (installment.discountApplied ?? 0) - discountApplied);
     if (installment.status === "paid") throw new ChitError("This month's installment already has a payment record.", 409);
     if (input.dueDate.slice(0, 7) > todayInIndia().slice(0, 7)) throw new ChitError("Only the current or an overdue installment can be recorded.", 409);
     if (money(input.amount) !== outstanding) throw new ChitError("Record the full installment amount in one payment.", 400);
@@ -4641,11 +4766,13 @@ var ChitService = class {
     }
     const now = (/* @__PURE__ */ new Date()).toISOString();
     const paidAmount = money(installment.paidAmount + input.amount);
+    const totalDiscountApplied = money((installment.discountApplied ?? 0) + discountApplied);
     const installments = member.installments.map(
       (item, index) => index === installmentIndex ? {
         ...item,
         paidAmount,
-        status: paidAmount >= item.amount ? "paid" : "partial",
+        ...totalDiscountApplied ? { discountApplied: totalDiscountApplied } : {},
+        status: paidAmount + totalDiscountApplied >= item.amount ? "paid" : "partial",
         paymentHistory: [...item.paymentHistory, {
           amount: money(input.amount),
           receivedAt: now,
@@ -4658,7 +4785,7 @@ var ChitService = class {
       } : item
     );
     const complete = installments.every(
-      (item) => item.status === "paid" && item.paidAmount >= item.amount
+      (item) => item.status === "paid" && item.paidAmount + (item.discountApplied ?? 0) >= item.amount
     );
     const scheme = complete ? await this.repo.getScheme(chitId) : null;
     if (complete && !scheme) {
@@ -4670,6 +4797,7 @@ var ChitService = class {
         ...member,
         installments,
         totalPaid: money(member.totalPaid + input.amount),
+        ...discountApplied ? { payableAmount: money(member.payableAmount - discountApplied) } : {},
         updatedAt: now
       },
       member.version,
@@ -4688,18 +4816,25 @@ var ChitService = class {
       let notified = 0;
       for (const member of members) {
         if (member.reminderSentMonth === reminderMonth) continue;
-        const installment = member.installments.find((item) => item.dueDate.slice(0, 7) === reminderMonth);
+        const installment = member.installments.find((item) => item.dueDate.slice(0, 7) === reminderMonth && item.dueDate.endsWith("-05"));
         if (!installment || installment.status === "paid") continue;
-        const outstanding = money(installment.amount - installment.paidAmount);
+        const isFinalInstallment = member.installments.at(-1)?.dueDate === installment.dueDate;
+        const expectedDiscount = isFinalInstallment && finalDiscountIsEarned(member) ? Number(member.discountAmount ?? 0) : 0;
+        const outstanding = money(installment.amount - installment.paidAmount - (installment.discountApplied ?? 0) - expectedDiscount);
         if (outstanding <= 0) continue;
         const sent = await this.notificationService.send({
           email: member.email,
           phone: member.phone,
           subject: `Payment reminder: ${scheme.name}`,
           message: `Reminder for ${scheme.name}: \u20B9${outstanding.toFixed(2)} remains in your chit scheme. Please contact us to make your payment.`,
-          disableSms: true
+          disableSms: true,
+          chitReminder: {
+            dueMonth: new Intl.DateTimeFormat("en-IN", { month: "long", year: "numeric", timeZone: "UTC" }).format(/* @__PURE__ */ new Date(`${installment.dueDate}T00:00:00.000Z`)),
+            amount: `\u20B9${outstanding.toFixed(2)}`,
+            dueDate: `${installment.dueDate.slice(8, 10)}-${installment.dueDate.slice(5, 7)}-${installment.dueDate.slice(0, 4)}`
+          }
         });
-        if (!sent.emailSent && !sent.smsSent) {
+        if (!sent.emailSent && !sent.smsSent && !sent.whatsAppSent) {
           continue;
         }
         await this.repo.markMemberReminderSent(
@@ -4790,10 +4925,11 @@ var createScheme = async (event) => {
       description: body.description,
       packageAmount: Number(body.packageAmount),
       discountType: body.discountType,
-      discountValue: Number(body.discountValue),
+      discountValue: Number(body.discountValue ?? 0),
       tenureMonths: Number(body.tenureMonths),
       startDate: body.startDate,
-      addOn: body.addOn
+      addOn: body.addOn,
+      perks: body.perks
     });
     return response(201, scheme);
   } catch (error) {
@@ -4822,7 +4958,7 @@ var joinScheme = async (event) => {
     const chitId = event.pathParameters?.chitId;
     if (!chitId) throw new ChitError("Scheme ID is required.", 400);
     const body = parseBody(event);
-    return response(201, await service.joinScheme(chitId, userId, Number(body.quantity ?? 1)));
+    return response(201, await service.joinScheme(chitId, userId, Number(body.quantity ?? 1), body.perkId));
   } catch (error) {
     return failure(error);
   }

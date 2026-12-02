@@ -1,9 +1,18 @@
 export type ChitDiscountType = "flat" | "percentage";
 
+export interface ChitPerk {
+    id: string;
+    label: string;
+    kind: "benefit" | "discount";
+    discountType?: ChitDiscountType;
+    discountValue?: number;
+}
+
 export interface ChitInstallment {
     dueDate: string;
     amount: number;
     paidAmount: number;
+    discountApplied?: number;
     status: "pending" | "partial" | "paid";
     paymentHistory: {
         amount: number;
@@ -23,6 +32,7 @@ export interface ChitScheme {
     name: string;
     description?: string;
     addOn?: string;
+    perks?: ChitPerk[];
     packageAmount: number;
     discountType: ChitDiscountType;
     discountValue: number;
@@ -48,6 +58,10 @@ export interface ChitMember {
     email?: string;
     joinedAt: string;
     quantity?: number;
+    selectedPerkId?: string;
+    selectedPerkLabel?: string;
+    /** Discount reserved for the final installment, earned only by paying every installment on time. */
+    discountAmount?: number;
     payableAmount: number;
     totalPaid: number;
     installments: ChitInstallment[];

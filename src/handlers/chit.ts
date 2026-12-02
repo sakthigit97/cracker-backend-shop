@@ -65,10 +65,11 @@ export const createScheme = async (event: any) => {
             description: body.description,
             packageAmount: Number(body.packageAmount),
             discountType: body.discountType,
-            discountValue: Number(body.discountValue),
+            discountValue: Number(body.discountValue ?? 0),
             tenureMonths: Number(body.tenureMonths),
             startDate: body.startDate,
             addOn: body.addOn,
+            perks: body.perks,
         });
         return response(201, scheme);
     } catch (error) {
@@ -100,7 +101,7 @@ export const joinScheme = async (event: any) => {
         const chitId = event.pathParameters?.chitId;
         if (!chitId) throw new ChitError("Scheme ID is required.", 400);
         const body = parseBody(event);
-        return response(201, await service.joinScheme(chitId, userId, Number(body.quantity ?? 1)));
+        return response(201, await service.joinScheme(chitId, userId, Number(body.quantity ?? 1), body.perkId));
     } catch (error) {
         return failure(error);
     }
