@@ -40,7 +40,7 @@ export class NotificationService {
         smsTemplateId?: string;
         smsVariables?: Record<string, string | number>;
         disableSms?: boolean;
-        chitReminder?: { dueMonth: string; amount: string; dueDate: string };
+        chitReminder?: { dueDate: string };
     }) {
         const config = await this.getConfig();
         const isEmailEnabled = config?.isEmailEnabled === true;

@@ -543,7 +543,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/bulkOrderAdjust.handler",
                 "Runtime": "nodejs24.x",
@@ -608,7 +608,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/orderDiscount.handler",
                 "Runtime": "nodejs24.x",
@@ -673,7 +673,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminRestoreProductDiscount.handler",
                 "Runtime": "nodejs24.x",
@@ -738,7 +738,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminInvoicePresign.handler",
                 "Runtime": "nodejs24.x",
@@ -803,7 +803,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/orderInvoice.handler",
                 "Runtime": "nodejs24.x",
@@ -868,7 +868,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminRefreshOrderAmount.handler",
                 "Runtime": "nodejs24.x",
@@ -933,7 +933,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminCreateComboPackage.handler",
                 "Runtime": "nodejs24.x",
@@ -998,7 +998,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminGetComboPackages.handler",
                 "Runtime": "nodejs24.x",
@@ -1063,7 +1063,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminGetComboPackage.handler",
                 "Runtime": "nodejs24.x",
@@ -1128,7 +1128,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminUpdateComboPackage.handler",
                 "Runtime": "nodejs24.x",
@@ -1193,7 +1193,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminAccountCreditReport.handler",
                 "Runtime": "nodejs24.x",
@@ -1258,7 +1258,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminBulkAccountCreditReport.handler",
                 "Runtime": "nodejs24.x",
@@ -1323,7 +1323,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminBulkSalesReport.handler",
                 "Runtime": "nodejs24.x",
@@ -1388,7 +1388,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminUpdateBulkOrderAddress.handler",
                 "Runtime": "nodejs24.x",
@@ -1453,7 +1453,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminUpdateOrderAddress.handler",
                 "Runtime": "nodejs24.x",
@@ -1518,7 +1518,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminDeleteComboPackage.handler",
                 "Runtime": "nodejs24.x",
@@ -1583,7 +1583,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/getUserByMobile.handler",
                 "Runtime": "nodejs24.x",
@@ -1648,7 +1648,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminApplyChitBalance.handler",
                 "Runtime": "nodejs24.x",
@@ -1713,7 +1713,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminRevertChitBalance.handler",
                 "Runtime": "nodejs24.x",
@@ -1778,7 +1778,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/flashSale.createHandler",
                 "Runtime": "nodejs24.x",
@@ -1843,7 +1843,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/flashSale.listHandler",
                 "Runtime": "nodejs24.x",
@@ -1908,7 +1908,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/flashSale.getHandler",
                 "Runtime": "nodejs24.x",
@@ -1973,7 +1973,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/flashSale.updateHandler",
                 "Runtime": "nodejs24.x",
@@ -2038,7 +2038,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/flashSale.cancelHandler",
                 "Runtime": "nodejs24.x",
@@ -2103,7 +2103,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/flashSalePresign.handler",
                 "Runtime": "nodejs24.x",
@@ -2168,7 +2168,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/flashSaleScheduler.handler",
                 "Runtime": "nodejs24.x",
@@ -2233,7 +2233,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/getActiveFlashSales.handler",
                 "Runtime": "nodejs24.x",
@@ -2298,7 +2298,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/adminGetComboProductNames.handler",
                 "Runtime": "nodejs24.x",
@@ -2363,7 +2363,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/cartCleanup.handler",
                 "Runtime": "nodejs24.x",
@@ -2428,7 +2428,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.createScheme",
                 "Runtime": "nodejs24.x",
@@ -2493,7 +2493,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.listSchemes",
                 "Runtime": "nodejs24.x",
@@ -2558,7 +2558,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.deleteScheme",
                 "Runtime": "nodejs24.x",
@@ -2623,7 +2623,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.listAvailableSchemes",
                 "Runtime": "nodejs24.x",
@@ -2688,7 +2688,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.joinScheme",
                 "Runtime": "nodejs24.x",
@@ -2753,7 +2753,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.listMySchemes",
                 "Runtime": "nodejs24.x",
@@ -2818,7 +2818,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.updateMembership",
                 "Runtime": "nodejs24.x",
@@ -2883,7 +2883,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.cancelMembership",
                 "Runtime": "nodejs24.x",
@@ -2948,7 +2948,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.listMembers",
                 "Runtime": "nodejs24.x",
@@ -3013,7 +3013,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.recordPayment",
                 "Runtime": "nodejs24.x",
@@ -3078,7 +3078,7 @@
               "Properties": {
                 "Code": {
                   "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                  "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
                 },
                 "Handler": "src/handlers/chit.sendScheduledReminders",
                 "Runtime": "nodejs24.x",
@@ -3178,7 +3178,7 @@
             "ChitReminderSchedulerEventsRuleSchedule1": {
               "Type": "AWS::Events::Rule",
               "Properties": {
-                "ScheduleExpression": "cron(0 3 * * ? *)",
+                "ScheduleExpression": "cron(0 3 3 * ? *)",
                 "State": "ENABLED",
                 "Targets": [
                   {
@@ -7170,7 +7170,7 @@
             {
               "schedule": {
                 "rate": [
-                  "cron(0 3 * * ? *)"
+                  "cron(0 3 3 * ? *)"
                 ],
                 "enabled": true
               }
@@ -7849,7 +7849,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/bulkOrderAdjust.handler",
               "Runtime": "nodejs24.x",
@@ -7914,7 +7914,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/orderDiscount.handler",
               "Runtime": "nodejs24.x",
@@ -7979,7 +7979,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminRestoreProductDiscount.handler",
               "Runtime": "nodejs24.x",
@@ -8044,7 +8044,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminInvoicePresign.handler",
               "Runtime": "nodejs24.x",
@@ -8109,7 +8109,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/orderInvoice.handler",
               "Runtime": "nodejs24.x",
@@ -8174,7 +8174,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminRefreshOrderAmount.handler",
               "Runtime": "nodejs24.x",
@@ -8239,7 +8239,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminCreateComboPackage.handler",
               "Runtime": "nodejs24.x",
@@ -8304,7 +8304,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminGetComboPackages.handler",
               "Runtime": "nodejs24.x",
@@ -8369,7 +8369,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminGetComboPackage.handler",
               "Runtime": "nodejs24.x",
@@ -8434,7 +8434,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminUpdateComboPackage.handler",
               "Runtime": "nodejs24.x",
@@ -8499,7 +8499,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminAccountCreditReport.handler",
               "Runtime": "nodejs24.x",
@@ -8564,7 +8564,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminBulkAccountCreditReport.handler",
               "Runtime": "nodejs24.x",
@@ -8629,7 +8629,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminBulkSalesReport.handler",
               "Runtime": "nodejs24.x",
@@ -8694,7 +8694,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminUpdateBulkOrderAddress.handler",
               "Runtime": "nodejs24.x",
@@ -8759,7 +8759,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminUpdateOrderAddress.handler",
               "Runtime": "nodejs24.x",
@@ -8824,7 +8824,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminDeleteComboPackage.handler",
               "Runtime": "nodejs24.x",
@@ -8889,7 +8889,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/getUserByMobile.handler",
               "Runtime": "nodejs24.x",
@@ -8954,7 +8954,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminApplyChitBalance.handler",
               "Runtime": "nodejs24.x",
@@ -9019,7 +9019,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminRevertChitBalance.handler",
               "Runtime": "nodejs24.x",
@@ -9084,7 +9084,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/flashSale.createHandler",
               "Runtime": "nodejs24.x",
@@ -9149,7 +9149,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/flashSale.listHandler",
               "Runtime": "nodejs24.x",
@@ -9214,7 +9214,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/flashSale.getHandler",
               "Runtime": "nodejs24.x",
@@ -9279,7 +9279,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/flashSale.updateHandler",
               "Runtime": "nodejs24.x",
@@ -9344,7 +9344,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/flashSale.cancelHandler",
               "Runtime": "nodejs24.x",
@@ -9409,7 +9409,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/flashSalePresign.handler",
               "Runtime": "nodejs24.x",
@@ -9474,7 +9474,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/flashSaleScheduler.handler",
               "Runtime": "nodejs24.x",
@@ -9539,7 +9539,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/getActiveFlashSales.handler",
               "Runtime": "nodejs24.x",
@@ -9604,7 +9604,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/adminGetComboProductNames.handler",
               "Runtime": "nodejs24.x",
@@ -9669,7 +9669,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/cartCleanup.handler",
               "Runtime": "nodejs24.x",
@@ -9734,7 +9734,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.createScheme",
               "Runtime": "nodejs24.x",
@@ -9799,7 +9799,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.listSchemes",
               "Runtime": "nodejs24.x",
@@ -9864,7 +9864,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.deleteScheme",
               "Runtime": "nodejs24.x",
@@ -9929,7 +9929,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.listAvailableSchemes",
               "Runtime": "nodejs24.x",
@@ -9994,7 +9994,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.joinScheme",
               "Runtime": "nodejs24.x",
@@ -10059,7 +10059,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.listMySchemes",
               "Runtime": "nodejs24.x",
@@ -10124,7 +10124,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.updateMembership",
               "Runtime": "nodejs24.x",
@@ -10189,7 +10189,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.cancelMembership",
               "Runtime": "nodejs24.x",
@@ -10254,7 +10254,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.listMembers",
               "Runtime": "nodejs24.x",
@@ -10319,7 +10319,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.recordPayment",
               "Runtime": "nodejs24.x",
@@ -10384,7 +10384,7 @@
             "Properties": {
               "Code": {
                 "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+                "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
               },
               "Handler": "src/handlers/chit.sendScheduledReminders",
               "Runtime": "nodejs24.x",
@@ -10484,7 +10484,7 @@
           "ChitReminderSchedulerEventsRuleSchedule1": {
             "Type": "AWS::Events::Rule",
             "Properties": {
-              "ScheduleExpression": "cron(0 3 * * ? *)",
+              "ScheduleExpression": "cron(0 3 3 * ? *)",
               "State": "ENABLED",
               "Targets": [
                 {
@@ -13612,7 +13612,7 @@
       "serviceProvider": null,
       "instanceParameters": null
     },
-    "serviceRawFile": "service: sivakassi-pyropark-shop-v2\r\n\r\ncustom:\r\n  stage: dev\r\n  region: ap-south-1\r\n\r\nprovider:\r\n  name: aws\r\n  runtime: nodejs24.x\r\n  versionFunctions: false\r\n  stage: ${self:custom.stage}\r\n  timeout: 60\r\n\r\n  environment:\r\n    JWT_SECRET: ${env:JWT_SECRET}\r\n    CART_TABLE: Carts-${self:custom.stage}\r\n    PRODUCTS_TABLE: Products-${self:custom.stage}\r\n    ORDERS_TABLE: Orders-${self:custom.stage}\r\n    BULK_ORDERS_TABLE: BulkOrders-${self:custom.stage}\r\n    BRAND_TABLE: Brands-${self:custom.stage}\r\n    CATEGORY_TABLE: Categories-${self:custom.stage}\r\n    USERS_TABLE: Users-${self:custom.stage}\r\n    ADMIN_CONFIG_TABLE: AdminConfig-${self:custom.stage}\r\n    DISCOUNT_TABLE: Discounts-${self:custom.stage}\r\n    CONTACT_TABLE: ContactUs-${self:custom.stage}\r\n    COUPONS_TABLE: Coupons-${self:custom.stage}\r\n    OTP_TABLE: OtpTable-${self:custom.stage}\r\n    ADMIN_CODES_TABLE: AdminCodes-${self:custom.stage}\r\n    FLASH_SALES_TABLE: FlashSales-${self:custom.stage}\r\n    CHITS_TABLE: Chits-${self:custom.stage}\r\n    OTP_TEMPLATE_ID: ${env:OTP_TEMPLATE_ID}\r\n    CONFIRM_ORDER_TID: ${env:CONFIRM_ORDER_TID}\r\n    ORDER_SUBMIT_TID: ${env:ORDER_SUBMIT_TID}\r\n    PAYMENT_CONFIRM_TID: ${env:PAYMENT_CONFIRM_TID}\r\n    CART_UPDATED_TID: ${env:CART_UPDATED_TID}\r\n    ORDER_DISPATCHED_TID: ${env:ORDER_DISPATCHED_TID}\r\n    MSG91_ESTIMATE_TEMPLATE: ${env:MSG91_ESTIMATE_TEMPLATE}\r\n    MSG91_EMAIL_FROM: ${env:MSG91_EMAIL_FROM}\r\n    MSG91_EMAIL_DOMAIN: ${env:MSG91_EMAIL_DOMAIN}\r\n    MSG91_EMAIL_FROM_NAME: ${env:MSG91_EMAIL_FROM_NAME}\r\n    DOMAIN: ${env:DOMAIN}\r\n    MSG91_AUTH_KEY: ${env:MSG91_AUTH_KEY}\r\n    MSG91_WHATSAPP_NUMBER: ${env:MSG91_WHATSAPP_NUMBER, '919884595718'}\r\n    MSG91_CHIT_REMINDER_TEMPLATE: ${env:MSG91_CHIT_REMINDER_TEMPLATE, 'chitreminder'}\r\n    MSG91_WHATSAPP_LANGUAGE: ${env:MSG91_WHATSAPP_LANGUAGE, 'en'}\r\n    RECAPTCHA_SECRET: ${env:RECAPTCHA_SECRET}\r\n    MAX_AI_PRODUCT_QTY: 10\r\n    BUCKET_NAME: sivakasi-pyropark-${aws:accountId}-${self:provider.stage}\r\n    CLOUDFRONT_DOMAIN: ${env:CLOUDFRONT_DOMAIN}\r\n    DISTRIBUTION_ID: ${env:DISTRIBUTION_ID}\r\n    STAGE: ${self:custom.stage}\r\n\r\n  httpApi:\r\n    cors:\r\n      allowedOrigins:\r\n        - http://localhost:5173\r\n        - https://frontend-cracker-shop.vercel.app\r\n        - https://d1wqhtxjg6zqoo.cloudfront.net\r\n        - https://sivakasipyropark.co.in\r\n        - https://www.sivakasipyropark.co.in\r\n        - https://dz9f4nfbnyjk1.cloudfront.net\r\n        - https://www.sivakasicrackers.co.in\r\n        - https://sivakasicrackers.co.in\r\n        - https://localhost\r\n\r\n      allowedHeaders:\r\n        - Content-Type\r\n        - Authorization\r\n        - x-guest-id\r\n\r\n      allowedMethods:\r\n        - GET\r\n        - POST\r\n        - PUT\r\n        - DELETE\r\n        - PATCH\r\n\r\n      allowCredentials: false\r\n\r\n    binaryMediaTypes:\r\n      - application/pdf\r\n\r\n  iam:\r\n    role:\r\n      statements:\r\n        - Effect: Allow\r\n          Action:\r\n            - dynamodb:GetItem\r\n            - dynamodb:PutItem\r\n            - dynamodb:UpdateItem\r\n            - dynamodb:Query\r\n            - dynamodb:Scan\r\n            - dynamodb:DeleteItem\r\n            - dynamodb:ConditionCheckItem\r\n            - dynamodb:BatchGetItem\r\n            - dynamodb:BatchWriteItem\r\n          Resource:\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Users-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Users-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Products-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Products-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Categories-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Brands-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Discounts-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Carts-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Orders-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Orders-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/BulkOrders-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/BulkOrders-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/AdminConfig-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/ContactUs-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/OtpTable-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Coupons-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/AdminCodes-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/FlashSales-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/FlashSales-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Chits-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Chits-${self:custom.stage}/index/*\r\n\r\n        - Effect: Allow\r\n          Action:\r\n            - s3:ListBucket\r\n          Resource:\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}\r\n\r\n        - Effect: Allow\r\n          Action:\r\n            - s3:PutObject\r\n            - s3:GetObject\r\n            - s3:DeleteObject\r\n          Resource:\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/products/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/imports/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/brands/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/categories/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/config/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/templates/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/invoices/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/flash-sales/*\r\n\r\nfunctions:\r\n  bulkAdjustOrder:\r\n    handler: src/handlers/bulkOrderAdjust.handler\r\n    events:\r\n      - httpApi:\r\n          path: /bulk-order/{orderId}/adjust\r\n          method: PUT\r\n\r\n      - httpApi:\r\n          path: /bulk-order/{orderId}/discount\r\n          method: PUT\r\n\r\n  applyOrderDiscount:\r\n    handler: src/handlers/orderDiscount.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/discount\r\n          method: PUT\r\n\r\n  adminRestoreProductsDiscounts:\r\n    handler: src/handlers/adminRestoreProductDiscount.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/discounts/products/restore\r\n          method: POST\r\n\r\n  adminInvoicePresign:\r\n    handler: src/handlers/adminInvoicePresign.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/invoice/presign\r\n          method: POST\r\n\r\n  orderInvoice:\r\n    handler: src/handlers/orderInvoice.handler\r\n    events:\r\n      - httpApi:\r\n          path: /orders/{orderId}/invoice\r\n          method: GET\r\n\r\n  adminRefreshOrderAmount:\r\n    handler: src/handlers/adminRefreshOrderAmount.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/refresh-amount\r\n          method: POST\r\n\r\n  adminCreateComboPackage:\r\n    handler: src/handlers/adminCreateComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages\r\n          method: POST\r\n\r\n  adminGetComboPackages:\r\n    handler: src/handlers/adminGetComboPackages.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages\r\n          method: GET\r\n\r\n  adminGetComboPackage:\r\n    handler: src/handlers/adminGetComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboId}\r\n          method: GET\r\n\r\n  adminUpdateComboPackage:\r\n    handler: src/handlers/adminUpdateComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboId}\r\n          method: PUT\r\n\r\n  adminAccountCreditReport:\r\n    handler: src/handlers/adminAccountCreditReport.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/reports/account-credits\r\n          method: GET\r\n\r\n  adminBulkAccountCreditReport:\r\n    handler: src/handlers/adminBulkAccountCreditReport.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/reports/bulk-account-credits\r\n          method: GET\r\n\r\n  adminBulkSalesReport:\r\n    handler: src/handlers/adminBulkSalesReport.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/reports/bulk-sales\r\n          method: GET\r\n\r\n  adminBulkUpdateAddress:\r\n    handler: src/handlers/adminUpdateBulkOrderAddress.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/bulk-orders/{orderId}/address\r\n          method: PUT\r\n\r\n  adminUpdateOrderAddress:\r\n    handler: src/handlers/adminUpdateOrderAddress.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/address\r\n          method: PUT\r\n\r\n  adminDeleteComboPackage:\r\n    handler: src/handlers/adminDeleteComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboId}\r\n          method: DELETE\r\n\r\n  getUserByMobile:\r\n    handler: src/handlers/getUserByMobile.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/users/{mobile}\r\n          method: GET\r\n\r\n  adminApplyChitBalance:\r\n    handler: src/handlers/adminApplyChitBalance.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/apply-chit-balance\r\n          method: POST\r\n\r\n  adminRevertChitBalance:\r\n    handler: src/handlers/adminRevertChitBalance.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/revert-chit-balance\r\n          method: POST\r\n\r\n  createFlashSale:\r\n    handler: src/handlers/flashSale.createHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales\r\n          method: post\r\n\r\n  listFlashSales:\r\n    handler: src/handlers/flashSale.listHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales\r\n          method: get\r\n\r\n  getFlashSale:\r\n    handler: src/handlers/flashSale.getHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/{flashSaleId}\r\n          method: get\r\n\r\n  updateFlashSale:\r\n    handler: src/handlers/flashSale.updateHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/{flashSaleId}\r\n          method: put\r\n\r\n  cancelFlashSale:\r\n    handler: src/handlers/flashSale.cancelHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/{flashSaleId}\r\n          method: delete\r\n\r\n  adminFlashSalePresign:\r\n    handler: src/handlers/flashSalePresign.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/presign\r\n          method: POST\r\n\r\n  flashSaleScheduler:\r\n    handler: src/handlers/flashSaleScheduler.handler\r\n    events:\r\n      - schedule:\r\n          rate: cron(0 0 * * ? *)\r\n          enabled: true\r\n\r\n  getActiveFlashSales:\r\n    handler: src/handlers/getActiveFlashSales.handler\r\n    events:\r\n      - httpApi:\r\n          path: /flash-sales/active\r\n          method: get\r\n\r\n  adminGetComboProductNames:\r\n    handler: src/handlers/adminGetComboProductNames.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboProductId}/products\r\n          method: get\r\n\r\n  cartCleanup:\r\n    handler: src/handlers/cartCleanup.handler\r\n    events:\r\n      - httpApi:\r\n          path: /cart/cleanup\r\n          method: POST\r\n\r\n  createChitScheme:\r\n    handler: src/handlers/chit.createScheme\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits\r\n          method: POST\r\n\r\n  listChitSchemes:\r\n    handler: src/handlers/chit.listSchemes\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits\r\n          method: GET\r\n\r\n  deleteChitScheme:\r\n    handler: src/handlers/chit.deleteScheme\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits/{chitId}\r\n          method: DELETE\r\n\r\n  listAvailableChitSchemes:\r\n    handler: src/handlers/chit.listAvailableSchemes\r\n    events:\r\n      - httpApi:\r\n          path: /chits/available\r\n          method: GET\r\n\r\n  joinChitScheme:\r\n    handler: src/handlers/chit.joinScheme\r\n    events:\r\n      - httpApi:\r\n          path: /chits/{chitId}/join\r\n          method: POST\r\n\r\n  listMyChitSchemes:\r\n    handler: src/handlers/chit.listMySchemes\r\n    events:\r\n      - httpApi:\r\n          path: /chits/mine\r\n          method: GET\r\n\r\n  updateChitMembership:\r\n    handler: src/handlers/chit.updateMembership\r\n    events:\r\n      - httpApi:\r\n          path: /chits/{chitId}/members/{membershipId}\r\n          method: PATCH\r\n\r\n  cancelChitMembership:\r\n    handler: src/handlers/chit.cancelMembership\r\n    events:\r\n      - httpApi:\r\n          path: /chits/{chitId}/members/{membershipId}\r\n          method: DELETE\r\n\r\n  listChitMembers:\r\n    handler: src/handlers/chit.listMembers\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits/{chitId}/members\r\n          method: GET\r\n\r\n  recordChitPayment:\r\n    handler: src/handlers/chit.recordPayment\r\n    events:\r\n      - httpApi:\r\n          # Keep the deployed route variable name to avoid API Gateway creating a conflicting route.\r\n          path: /admin/chits/{chitId}/members/{userId}/payments\r\n          method: POST\r\n\r\n  chitReminderScheduler:\r\n    handler: src/handlers/chit.sendScheduledReminders\r\n    events:\r\n      - schedule:\r\n          rate: cron(0 3 * * ? *)\r\n          enabled: true\r\n\r\nresources:\r\n  Resources:\r\n    ChitsTable:\r\n      Type: AWS::DynamoDB::Table\r\n      Properties:\r\n        TableName: Chits-${self:custom.stage}\r\n        BillingMode: PAY_PER_REQUEST\r\n        AttributeDefinitions:\r\n          - AttributeName: chitId\r\n            AttributeType: S\r\n          - AttributeName: recordId\r\n            AttributeType: S\r\n          - AttributeName: userId\r\n            AttributeType: S\r\n          - AttributeName: schemeId\r\n            AttributeType: S\r\n        KeySchema:\r\n          - AttributeName: chitId\r\n            KeyType: HASH\r\n          - AttributeName: recordId\r\n            KeyType: RANGE\r\n        GlobalSecondaryIndexes:\r\n          - IndexName: userId-schemeId-index\r\n            KeySchema:\r\n              - AttributeName: userId\r\n                KeyType: HASH\r\n              - AttributeName: schemeId\r\n                KeyType: RANGE\r\n            Projection:\r\n              ProjectionType: ALL\r\n\r\n    FlashSalesTable:\r\n      Type: AWS::DynamoDB::Table\r\n      Properties:\r\n        TableName: FlashSales-${self:custom.stage}\r\n        BillingMode: PAY_PER_REQUEST\r\n        AttributeDefinitions:\r\n          - AttributeName: flashSaleId\r\n            AttributeType: S\r\n          - AttributeName: productId\r\n            AttributeType: S\r\n          - AttributeName: startAt\r\n            AttributeType: S\r\n          - AttributeName: status\r\n            AttributeType: S\r\n          - AttributeName: endAt\r\n            AttributeType: S\r\n\r\n        KeySchema:\r\n          - AttributeName: flashSaleId\r\n            KeyType: HASH\r\n\r\n        GlobalSecondaryIndexes:\r\n          - IndexName: productId-startAt-index\r\n            KeySchema:\r\n              - AttributeName: productId\r\n                KeyType: HASH\r\n              - AttributeName: startAt\r\n                KeyType: RANGE\r\n            Projection:\r\n              ProjectionType: ALL\r\n\r\n          - IndexName: status-endAt-index\r\n            KeySchema:\r\n              - AttributeName: status\r\n                KeyType: HASH\r\n              - AttributeName: endAt\r\n                KeyType: RANGE\r\n            Projection:\r\n              ProjectionType: ALL\r\n",
+    "serviceRawFile": "service: sivakassi-pyropark-shop-v2\r\n\r\ncustom:\r\n  stage: dev\r\n  region: ap-south-1\r\n\r\nprovider:\r\n  name: aws\r\n  runtime: nodejs24.x\r\n  versionFunctions: false\r\n  stage: ${self:custom.stage}\r\n  timeout: 60\r\n\r\n  environment:\r\n    JWT_SECRET: ${env:JWT_SECRET}\r\n    CART_TABLE: Carts-${self:custom.stage}\r\n    PRODUCTS_TABLE: Products-${self:custom.stage}\r\n    ORDERS_TABLE: Orders-${self:custom.stage}\r\n    BULK_ORDERS_TABLE: BulkOrders-${self:custom.stage}\r\n    BRAND_TABLE: Brands-${self:custom.stage}\r\n    CATEGORY_TABLE: Categories-${self:custom.stage}\r\n    USERS_TABLE: Users-${self:custom.stage}\r\n    ADMIN_CONFIG_TABLE: AdminConfig-${self:custom.stage}\r\n    DISCOUNT_TABLE: Discounts-${self:custom.stage}\r\n    CONTACT_TABLE: ContactUs-${self:custom.stage}\r\n    COUPONS_TABLE: Coupons-${self:custom.stage}\r\n    OTP_TABLE: OtpTable-${self:custom.stage}\r\n    ADMIN_CODES_TABLE: AdminCodes-${self:custom.stage}\r\n    FLASH_SALES_TABLE: FlashSales-${self:custom.stage}\r\n    CHITS_TABLE: Chits-${self:custom.stage}\r\n    OTP_TEMPLATE_ID: ${env:OTP_TEMPLATE_ID}\r\n    CONFIRM_ORDER_TID: ${env:CONFIRM_ORDER_TID}\r\n    ORDER_SUBMIT_TID: ${env:ORDER_SUBMIT_TID}\r\n    PAYMENT_CONFIRM_TID: ${env:PAYMENT_CONFIRM_TID}\r\n    CART_UPDATED_TID: ${env:CART_UPDATED_TID}\r\n    ORDER_DISPATCHED_TID: ${env:ORDER_DISPATCHED_TID}\r\n    MSG91_ESTIMATE_TEMPLATE: ${env:MSG91_ESTIMATE_TEMPLATE}\r\n    MSG91_EMAIL_FROM: ${env:MSG91_EMAIL_FROM}\r\n    MSG91_EMAIL_DOMAIN: ${env:MSG91_EMAIL_DOMAIN}\r\n    MSG91_EMAIL_FROM_NAME: ${env:MSG91_EMAIL_FROM_NAME}\r\n    DOMAIN: ${env:DOMAIN}\r\n    MSG91_AUTH_KEY: ${env:MSG91_AUTH_KEY}\r\n    MSG91_WHATSAPP_NUMBER: ${env:MSG91_WHATSAPP_NUMBER, '919884595718'}\r\n    MSG91_CHIT_REMINDER_TEMPLATE: ${env:MSG91_CHIT_REMINDER_TEMPLATE, 'chitreminder'}\r\n    MSG91_WHATSAPP_LANGUAGE: ${env:MSG91_WHATSAPP_LANGUAGE, 'en'}\r\n    RECAPTCHA_SECRET: ${env:RECAPTCHA_SECRET}\r\n    MAX_AI_PRODUCT_QTY: 10\r\n    BUCKET_NAME: sivakasi-pyropark-${aws:accountId}-${self:provider.stage}\r\n    CLOUDFRONT_DOMAIN: ${env:CLOUDFRONT_DOMAIN}\r\n    DISTRIBUTION_ID: ${env:DISTRIBUTION_ID}\r\n    STAGE: ${self:custom.stage}\r\n\r\n  httpApi:\r\n    cors:\r\n      allowedOrigins:\r\n        - http://localhost:5173\r\n        - https://frontend-cracker-shop.vercel.app\r\n        - https://d1wqhtxjg6zqoo.cloudfront.net\r\n        - https://sivakasipyropark.co.in\r\n        - https://www.sivakasipyropark.co.in\r\n        - https://dz9f4nfbnyjk1.cloudfront.net\r\n        - https://www.sivakasicrackers.co.in\r\n        - https://sivakasicrackers.co.in\r\n        - https://localhost\r\n\r\n      allowedHeaders:\r\n        - Content-Type\r\n        - Authorization\r\n        - x-guest-id\r\n\r\n      allowedMethods:\r\n        - GET\r\n        - POST\r\n        - PUT\r\n        - DELETE\r\n        - PATCH\r\n\r\n      allowCredentials: false\r\n\r\n    binaryMediaTypes:\r\n      - application/pdf\r\n\r\n  iam:\r\n    role:\r\n      statements:\r\n        - Effect: Allow\r\n          Action:\r\n            - dynamodb:GetItem\r\n            - dynamodb:PutItem\r\n            - dynamodb:UpdateItem\r\n            - dynamodb:Query\r\n            - dynamodb:Scan\r\n            - dynamodb:DeleteItem\r\n            - dynamodb:ConditionCheckItem\r\n            - dynamodb:BatchGetItem\r\n            - dynamodb:BatchWriteItem\r\n          Resource:\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Users-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Users-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Products-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Products-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Categories-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Brands-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Discounts-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Carts-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Orders-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Orders-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/BulkOrders-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/BulkOrders-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/AdminConfig-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/ContactUs-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/OtpTable-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Coupons-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/AdminCodes-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/FlashSales-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/FlashSales-${self:custom.stage}/index/*\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Chits-${self:custom.stage}\r\n            - arn:aws:dynamodb:${self:custom.region}:*:table/Chits-${self:custom.stage}/index/*\r\n\r\n        - Effect: Allow\r\n          Action:\r\n            - s3:ListBucket\r\n          Resource:\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}\r\n\r\n        - Effect: Allow\r\n          Action:\r\n            - s3:PutObject\r\n            - s3:GetObject\r\n            - s3:DeleteObject\r\n          Resource:\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/products/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/imports/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/brands/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/categories/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/config/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/templates/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/invoices/*\r\n            - arn:aws:s3:::sivakasi-pyropark-${aws:accountId}-${self:provider.stage}/flash-sales/*\r\n\r\nfunctions:\r\n  bulkAdjustOrder:\r\n    handler: src/handlers/bulkOrderAdjust.handler\r\n    events:\r\n      - httpApi:\r\n          path: /bulk-order/{orderId}/adjust\r\n          method: PUT\r\n\r\n      - httpApi:\r\n          path: /bulk-order/{orderId}/discount\r\n          method: PUT\r\n\r\n  applyOrderDiscount:\r\n    handler: src/handlers/orderDiscount.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/discount\r\n          method: PUT\r\n\r\n  adminRestoreProductsDiscounts:\r\n    handler: src/handlers/adminRestoreProductDiscount.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/discounts/products/restore\r\n          method: POST\r\n\r\n  adminInvoicePresign:\r\n    handler: src/handlers/adminInvoicePresign.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/invoice/presign\r\n          method: POST\r\n\r\n  orderInvoice:\r\n    handler: src/handlers/orderInvoice.handler\r\n    events:\r\n      - httpApi:\r\n          path: /orders/{orderId}/invoice\r\n          method: GET\r\n\r\n  adminRefreshOrderAmount:\r\n    handler: src/handlers/adminRefreshOrderAmount.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/refresh-amount\r\n          method: POST\r\n\r\n  adminCreateComboPackage:\r\n    handler: src/handlers/adminCreateComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages\r\n          method: POST\r\n\r\n  adminGetComboPackages:\r\n    handler: src/handlers/adminGetComboPackages.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages\r\n          method: GET\r\n\r\n  adminGetComboPackage:\r\n    handler: src/handlers/adminGetComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboId}\r\n          method: GET\r\n\r\n  adminUpdateComboPackage:\r\n    handler: src/handlers/adminUpdateComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboId}\r\n          method: PUT\r\n\r\n  adminAccountCreditReport:\r\n    handler: src/handlers/adminAccountCreditReport.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/reports/account-credits\r\n          method: GET\r\n\r\n  adminBulkAccountCreditReport:\r\n    handler: src/handlers/adminBulkAccountCreditReport.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/reports/bulk-account-credits\r\n          method: GET\r\n\r\n  adminBulkSalesReport:\r\n    handler: src/handlers/adminBulkSalesReport.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/reports/bulk-sales\r\n          method: GET\r\n\r\n  adminBulkUpdateAddress:\r\n    handler: src/handlers/adminUpdateBulkOrderAddress.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/bulk-orders/{orderId}/address\r\n          method: PUT\r\n\r\n  adminUpdateOrderAddress:\r\n    handler: src/handlers/adminUpdateOrderAddress.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/address\r\n          method: PUT\r\n\r\n  adminDeleteComboPackage:\r\n    handler: src/handlers/adminDeleteComboPackage.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboId}\r\n          method: DELETE\r\n\r\n  getUserByMobile:\r\n    handler: src/handlers/getUserByMobile.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/users/{mobile}\r\n          method: GET\r\n\r\n  adminApplyChitBalance:\r\n    handler: src/handlers/adminApplyChitBalance.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/apply-chit-balance\r\n          method: POST\r\n\r\n  adminRevertChitBalance:\r\n    handler: src/handlers/adminRevertChitBalance.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/orders/{orderId}/revert-chit-balance\r\n          method: POST\r\n\r\n  createFlashSale:\r\n    handler: src/handlers/flashSale.createHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales\r\n          method: post\r\n\r\n  listFlashSales:\r\n    handler: src/handlers/flashSale.listHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales\r\n          method: get\r\n\r\n  getFlashSale:\r\n    handler: src/handlers/flashSale.getHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/{flashSaleId}\r\n          method: get\r\n\r\n  updateFlashSale:\r\n    handler: src/handlers/flashSale.updateHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/{flashSaleId}\r\n          method: put\r\n\r\n  cancelFlashSale:\r\n    handler: src/handlers/flashSale.cancelHandler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/{flashSaleId}\r\n          method: delete\r\n\r\n  adminFlashSalePresign:\r\n    handler: src/handlers/flashSalePresign.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/flash-sales/presign\r\n          method: POST\r\n\r\n  flashSaleScheduler:\r\n    handler: src/handlers/flashSaleScheduler.handler\r\n    events:\r\n      - schedule:\r\n          rate: cron(0 0 * * ? *)\r\n          enabled: true\r\n\r\n  getActiveFlashSales:\r\n    handler: src/handlers/getActiveFlashSales.handler\r\n    events:\r\n      - httpApi:\r\n          path: /flash-sales/active\r\n          method: get\r\n\r\n  adminGetComboProductNames:\r\n    handler: src/handlers/adminGetComboProductNames.handler\r\n    events:\r\n      - httpApi:\r\n          path: /admin/combo-packages/{comboProductId}/products\r\n          method: get\r\n\r\n  cartCleanup:\r\n    handler: src/handlers/cartCleanup.handler\r\n    events:\r\n      - httpApi:\r\n          path: /cart/cleanup\r\n          method: POST\r\n\r\n  createChitScheme:\r\n    handler: src/handlers/chit.createScheme\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits\r\n          method: POST\r\n\r\n  listChitSchemes:\r\n    handler: src/handlers/chit.listSchemes\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits\r\n          method: GET\r\n\r\n  deleteChitScheme:\r\n    handler: src/handlers/chit.deleteScheme\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits/{chitId}\r\n          method: DELETE\r\n\r\n  listAvailableChitSchemes:\r\n    handler: src/handlers/chit.listAvailableSchemes\r\n    events:\r\n      - httpApi:\r\n          path: /chits/available\r\n          method: GET\r\n\r\n  joinChitScheme:\r\n    handler: src/handlers/chit.joinScheme\r\n    events:\r\n      - httpApi:\r\n          path: /chits/{chitId}/join\r\n          method: POST\r\n\r\n  listMyChitSchemes:\r\n    handler: src/handlers/chit.listMySchemes\r\n    events:\r\n      - httpApi:\r\n          path: /chits/mine\r\n          method: GET\r\n\r\n  updateChitMembership:\r\n    handler: src/handlers/chit.updateMembership\r\n    events:\r\n      - httpApi:\r\n          path: /chits/{chitId}/members/{membershipId}\r\n          method: PATCH\r\n\r\n  cancelChitMembership:\r\n    handler: src/handlers/chit.cancelMembership\r\n    events:\r\n      - httpApi:\r\n          path: /chits/{chitId}/members/{membershipId}\r\n          method: DELETE\r\n\r\n  listChitMembers:\r\n    handler: src/handlers/chit.listMembers\r\n    events:\r\n      - httpApi:\r\n          path: /admin/chits/{chitId}/members\r\n          method: GET\r\n\r\n  recordChitPayment:\r\n    handler: src/handlers/chit.recordPayment\r\n    events:\r\n      - httpApi:\r\n          # Keep the deployed route variable name to avoid API Gateway creating a conflicting route.\r\n          path: /admin/chits/{chitId}/members/{userId}/payments\r\n          method: POST\r\n\r\n  chitReminderScheduler:\r\n    handler: src/handlers/chit.sendScheduledReminders\r\n    events:\r\n      - schedule:\r\n          rate: cron(0 3 3 * ? *)\r\n          enabled: true\r\n\r\nresources:\r\n  Resources:\r\n    ChitsTable:\r\n      Type: AWS::DynamoDB::Table\r\n      Properties:\r\n        TableName: Chits-${self:custom.stage}\r\n        BillingMode: PAY_PER_REQUEST\r\n        AttributeDefinitions:\r\n          - AttributeName: chitId\r\n            AttributeType: S\r\n          - AttributeName: recordId\r\n            AttributeType: S\r\n          - AttributeName: userId\r\n            AttributeType: S\r\n          - AttributeName: schemeId\r\n            AttributeType: S\r\n        KeySchema:\r\n          - AttributeName: chitId\r\n            KeyType: HASH\r\n          - AttributeName: recordId\r\n            KeyType: RANGE\r\n        GlobalSecondaryIndexes:\r\n          - IndexName: userId-schemeId-index\r\n            KeySchema:\r\n              - AttributeName: userId\r\n                KeyType: HASH\r\n              - AttributeName: schemeId\r\n                KeyType: RANGE\r\n            Projection:\r\n              ProjectionType: ALL\r\n\r\n    FlashSalesTable:\r\n      Type: AWS::DynamoDB::Table\r\n      Properties:\r\n        TableName: FlashSales-${self:custom.stage}\r\n        BillingMode: PAY_PER_REQUEST\r\n        AttributeDefinitions:\r\n          - AttributeName: flashSaleId\r\n            AttributeType: S\r\n          - AttributeName: productId\r\n            AttributeType: S\r\n          - AttributeName: startAt\r\n            AttributeType: S\r\n          - AttributeName: status\r\n            AttributeType: S\r\n          - AttributeName: endAt\r\n            AttributeType: S\r\n\r\n        KeySchema:\r\n          - AttributeName: flashSaleId\r\n            KeyType: HASH\r\n\r\n        GlobalSecondaryIndexes:\r\n          - IndexName: productId-startAt-index\r\n            KeySchema:\r\n              - AttributeName: productId\r\n                KeyType: HASH\r\n              - AttributeName: startAt\r\n                KeyType: RANGE\r\n            Projection:\r\n              ProjectionType: ALL\r\n\r\n          - IndexName: status-endAt-index\r\n            KeySchema:\r\n              - AttributeName: status\r\n                KeyType: HASH\r\n              - AttributeName: endAt\r\n                KeyType: RANGE\r\n            Projection:\r\n              ProjectionType: ALL\r\n",
     "command": [
       "deploy"
     ],
@@ -14040,7 +14040,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/bulkOrderAdjust.handler",
             "Runtime": "nodejs24.x",
@@ -14105,7 +14105,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/orderDiscount.handler",
             "Runtime": "nodejs24.x",
@@ -14170,7 +14170,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminRestoreProductDiscount.handler",
             "Runtime": "nodejs24.x",
@@ -14235,7 +14235,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminInvoicePresign.handler",
             "Runtime": "nodejs24.x",
@@ -14300,7 +14300,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/orderInvoice.handler",
             "Runtime": "nodejs24.x",
@@ -14365,7 +14365,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminRefreshOrderAmount.handler",
             "Runtime": "nodejs24.x",
@@ -14430,7 +14430,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminCreateComboPackage.handler",
             "Runtime": "nodejs24.x",
@@ -14495,7 +14495,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminGetComboPackages.handler",
             "Runtime": "nodejs24.x",
@@ -14560,7 +14560,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminGetComboPackage.handler",
             "Runtime": "nodejs24.x",
@@ -14625,7 +14625,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminUpdateComboPackage.handler",
             "Runtime": "nodejs24.x",
@@ -14690,7 +14690,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminAccountCreditReport.handler",
             "Runtime": "nodejs24.x",
@@ -14755,7 +14755,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminBulkAccountCreditReport.handler",
             "Runtime": "nodejs24.x",
@@ -14820,7 +14820,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminBulkSalesReport.handler",
             "Runtime": "nodejs24.x",
@@ -14885,7 +14885,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminUpdateBulkOrderAddress.handler",
             "Runtime": "nodejs24.x",
@@ -14950,7 +14950,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminUpdateOrderAddress.handler",
             "Runtime": "nodejs24.x",
@@ -15015,7 +15015,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminDeleteComboPackage.handler",
             "Runtime": "nodejs24.x",
@@ -15080,7 +15080,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/getUserByMobile.handler",
             "Runtime": "nodejs24.x",
@@ -15145,7 +15145,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminApplyChitBalance.handler",
             "Runtime": "nodejs24.x",
@@ -15210,7 +15210,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminRevertChitBalance.handler",
             "Runtime": "nodejs24.x",
@@ -15275,7 +15275,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/flashSale.createHandler",
             "Runtime": "nodejs24.x",
@@ -15340,7 +15340,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/flashSale.listHandler",
             "Runtime": "nodejs24.x",
@@ -15405,7 +15405,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/flashSale.getHandler",
             "Runtime": "nodejs24.x",
@@ -15470,7 +15470,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/flashSale.updateHandler",
             "Runtime": "nodejs24.x",
@@ -15535,7 +15535,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/flashSale.cancelHandler",
             "Runtime": "nodejs24.x",
@@ -15600,7 +15600,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/flashSalePresign.handler",
             "Runtime": "nodejs24.x",
@@ -15665,7 +15665,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/flashSaleScheduler.handler",
             "Runtime": "nodejs24.x",
@@ -15730,7 +15730,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/getActiveFlashSales.handler",
             "Runtime": "nodejs24.x",
@@ -15795,7 +15795,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/adminGetComboProductNames.handler",
             "Runtime": "nodejs24.x",
@@ -15860,7 +15860,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/cartCleanup.handler",
             "Runtime": "nodejs24.x",
@@ -15925,7 +15925,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.createScheme",
             "Runtime": "nodejs24.x",
@@ -15990,7 +15990,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.listSchemes",
             "Runtime": "nodejs24.x",
@@ -16055,7 +16055,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.deleteScheme",
             "Runtime": "nodejs24.x",
@@ -16120,7 +16120,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.listAvailableSchemes",
             "Runtime": "nodejs24.x",
@@ -16185,7 +16185,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.joinScheme",
             "Runtime": "nodejs24.x",
@@ -16250,7 +16250,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.listMySchemes",
             "Runtime": "nodejs24.x",
@@ -16315,7 +16315,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.updateMembership",
             "Runtime": "nodejs24.x",
@@ -16380,7 +16380,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.cancelMembership",
             "Runtime": "nodejs24.x",
@@ -16445,7 +16445,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.listMembers",
             "Runtime": "nodejs24.x",
@@ -16510,7 +16510,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.recordPayment",
             "Runtime": "nodejs24.x",
@@ -16575,7 +16575,7 @@
           "Properties": {
             "Code": {
               "S3Bucket": "serverless-framework-deployments-ap-south-1-05523700-d247",
-              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796535826024-2026-12-06T05:43:46.024Z/sivakassi-pyropark-shop-v2.zip"
+              "S3Key": "serverless/sivakassi-pyropark-shop-v2/dev/1796536834422-2026-12-06T06:00:34.422Z/sivakassi-pyropark-shop-v2.zip"
             },
             "Handler": "src/handlers/chit.sendScheduledReminders",
             "Runtime": "nodejs24.x",
@@ -16675,7 +16675,7 @@
         "ChitReminderSchedulerEventsRuleSchedule1": {
           "Type": "AWS::Events::Rule",
           "Properties": {
-            "ScheduleExpression": "cron(0 3 * * ? *)",
+            "ScheduleExpression": "cron(0 3 3 * ? *)",
             "State": "ENABLED",
             "Targets": [
               {

@@ -4493,6 +4493,7 @@ var AdminConfigService = class {
 
 // src/utils/whatsapp.service.ts
 var MSG91_WHATSAPP_URL = "https://control.msg91.com/api/v5/whatsapp/whatsapp-outbound-message/bulk";
+var CHIT_WHATSAPP_CONTACTS = ["9994252823", "9952500607"];
 function recipientNumber(phone) {
   const digits = phone.replace(/\D/g, "");
   if (digits.length === 10) return `91${digits}`;
@@ -4522,9 +4523,9 @@ var WhatsAppService = class {
             to_and_components: [{
               to: [recipientNumber(input.to)],
               components: {
-                body_1: { type: "text", value: input.dueMonth },
-                body_2: { type: "text", value: input.amount },
-                body_3: { type: "text", value: input.dueDate }
+                body_1: { type: "text", value: input.dueDate },
+                body_2: { type: "text", value: CHIT_WHATSAPP_CONTACTS[0] },
+                body_3: { type: "text", value: CHIT_WHATSAPP_CONTACTS[1] }
               }
             }]
           }
@@ -5040,9 +5041,12 @@ var ChitService = class {
           message: `Reminder for ${scheme.name}: \u20B9${outstanding.toFixed(2)} remains in your chit scheme. Please contact us to make your payment.`,
           disableSms: true,
           chitReminder: {
-            dueMonth: new Intl.DateTimeFormat("en-IN", { month: "long", year: "numeric", timeZone: "UTC" }).format(/* @__PURE__ */ new Date(`${installment.dueDate}T00:00:00.000Z`)),
-            amount: `\u20B9${outstanding.toFixed(2)}`,
-            dueDate: `${installment.dueDate.slice(8, 10)}-${installment.dueDate.slice(5, 7)}-${installment.dueDate.slice(0, 4)}`
+            dueDate: new Intl.DateTimeFormat("en-US", {
+              month: "short",
+              day: "numeric",
+              year: "numeric",
+              timeZone: "UTC"
+            }).format(/* @__PURE__ */ new Date(`${installment.dueDate}T00:00:00.000Z`))
           }
         });
         if (!sent.emailSent && !sent.smsSent && !sent.whatsAppSent) {

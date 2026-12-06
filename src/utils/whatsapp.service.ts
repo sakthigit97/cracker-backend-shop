@@ -1,4 +1,5 @@
 const MSG91_WHATSAPP_URL = "https://control.msg91.com/api/v5/whatsapp/whatsapp-outbound-message/bulk";
+const CHIT_WHATSAPP_CONTACTS = ["9994252823", "9952500607"] as const;
 
 function recipientNumber(phone: string) {
     const digits = phone.replace(/\D/g, "");
@@ -8,7 +9,7 @@ function recipientNumber(phone: string) {
 }
 
 export class WhatsAppService {
-    async sendChitReminder(input: { to: string; dueMonth: string; amount: string; dueDate: string }) {
+    async sendChitReminder(input: { to: string; dueDate: string }) {
         const authKey = process.env.MSG91_AUTH_KEY;
         const integratedNumber = process.env.MSG91_WHATSAPP_NUMBER;
         const templateName = process.env.MSG91_CHIT_REMINDER_TEMPLATE;
@@ -30,9 +31,9 @@ export class WhatsAppService {
                         to_and_components: [{
                             to: [recipientNumber(input.to)],
                             components: {
-                                body_1: { type: "text", value: input.dueMonth },
-                                body_2: { type: "text", value: input.amount },
-                                body_3: { type: "text", value: input.dueDate },
+                                body_1: { type: "text", value: input.dueDate },
+                                body_2: { type: "text", value: CHIT_WHATSAPP_CONTACTS[0] },
+                                body_3: { type: "text", value: CHIT_WHATSAPP_CONTACTS[1] },
                             },
                         }],
                     },

@@ -561,10 +561,12 @@ export class ChitService {
                         `in your chit scheme. Please contact us to make your payment.`,
                     disableSms: true,
                     chitReminder: {
-                        dueMonth: new Intl.DateTimeFormat("en-IN", { month: "long", year: "numeric", timeZone: "UTC" })
-                            .format(new Date(`${installment.dueDate}T00:00:00.000Z`)),
-                        amount: `₹${outstanding.toFixed(2)}`,
-                        dueDate: `${installment.dueDate.slice(8, 10)}-${installment.dueDate.slice(5, 7)}-${installment.dueDate.slice(0, 4)}`,
+                        dueDate: new Intl.DateTimeFormat("en-US", {
+                            month: "short",
+                            day: "numeric",
+                            year: "numeric",
+                            timeZone: "UTC",
+                        }).format(new Date(`${installment.dueDate}T00:00:00.000Z`)),
                     },
                 });
                 if (!sent.emailSent && !sent.smsSent && !sent.whatsAppSent) {
