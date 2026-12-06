@@ -359,6 +359,13 @@ functions:
           path: /admin/chits
           method: GET
 
+  deleteChitScheme:
+    handler: src/handlers/chit.deleteScheme
+    events:
+      - httpApi:
+          path: /admin/chits/{chitId}
+          method: DELETE
+
   listAvailableChitSchemes:
     handler: src/handlers/chit.listAvailableSchemes
     events:
@@ -380,6 +387,20 @@ functions:
           path: /chits/mine
           method: GET
 
+  updateChitMembership:
+    handler: src/handlers/chit.updateMembership
+    events:
+      - httpApi:
+          path: /chits/{chitId}/members/{membershipId}
+          method: PATCH
+
+  cancelChitMembership:
+    handler: src/handlers/chit.cancelMembership
+    events:
+      - httpApi:
+          path: /chits/{chitId}/members/{membershipId}
+          method: DELETE
+
   listChitMembers:
     handler: src/handlers/chit.listMembers
     events:
@@ -391,6 +412,7 @@ functions:
     handler: src/handlers/chit.recordPayment
     events:
       - httpApi:
+          # Keep the deployed route variable name to avoid API Gateway creating a conflicting route.
           path: /admin/chits/{chitId}/members/{userId}/payments
           method: POST
 

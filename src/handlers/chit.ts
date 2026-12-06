@@ -86,9 +86,19 @@ export const listSchemes = async (event: any) => {
     }
 };
 
+export const deleteScheme = async (event: any) => {
+    try {
+        requireRole(event, "admin");
+        const chitId = event.pathParameters?.chitId;
+        if (!chitId) throw new ChitError("Scheme ID is required.", 400);
+        return response(200, await service.deleteScheme(chitId));
+    } catch (error) {
+        return failure(error);
+    }
+};
+
 export const listAvailableSchemes = async (event: any) => {
     try {
-        requireRole(event, "user");
         return response(200, await service.listAvailableSchemes());
     } catch (error) {
         return failure(error);
@@ -116,6 +126,46 @@ export const listMySchemes = async (event: any) => {
     }
 };
 
+export const updateMembership = async (event: any) => {
+    try {
+        const payload = verifyJwt(event);
+        const role = String(payload.role).toLowerCase();
+        if (role !== "user" && role !== "admin") throw new ChitError("Forbidden.", 403);
+        const { chitId, membershipId } = event.pathParameters ?? {};
+        if (!chitId || !membershipId) throw new ChitError("Scheme and membership IDs are required.", 400);
+        const body = parseBody(event);
+        const updated = await service.updateMembership(
+            chitId,
+            membershipId,
+            String(payload.userId),
+            role === "admin",
+            Number(body.quantity ?? 1),
+            body.perkId
+        );
+        return response(200, updated);
+    } catch (error) {
+        return failure(error);
+    }
+};
+
+export const cancelMembership = async (event: any) => {
+    try {
+        const payload = verifyJwt(event);
+        const role = String(payload.role).toLowerCase();
+        if (role !== "user" && role !== "admin") throw new ChitError("Forbidden.", 403);
+        const { chitId, membershipId } = event.pathParameters ?? {};
+        if (!chitId || !membershipId) throw new ChitError("Scheme and membership IDs are required.", 400);
+        return response(200, await service.cancelMembership(
+            chitId,
+            membershipId,
+            String(payload.userId),
+            role === "admin"
+        ));
+    } catch (error) {
+        return failure(error);
+    }
+};
+
 export const listMembers = async (event: any) => {
     try {
         requireRole(event, "admin");
@@ -130,14 +180,17 @@ export const listMembers = async (event: any) => {
 export const recordPayment = async (event: any) => {
     try {
         const { userId: adminId } = requireRole(event, "admin");
-        const { chitId, userId } = event.pathParameters ?? {};
-        if (!chitId || !userId) {
+        const { chitId } = event.pathParameters ?? {};
+        // API Gateway already has this deployed route with the variable name `userId`.
+        // Its value is now the unique membership ID, not the customer's user ID.
+        const membershipId = event.pathParameters?.membershipId ?? event.pathParameters?.userId;
+        if (!chitId || !membershipId) {
             throw new ChitError("Scheme ID and member ID are required.", 400);
         }
         const body = parseBody(event);
         const member = await service.recordPayment(
             chitId,
-            userId,
+            membershipId,
             {
                 dueDate: body.dueDate,
                 amount: Number(body.amount),

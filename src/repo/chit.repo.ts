@@ -1,5 +1,6 @@
 import {
     GetCommand,
+    DeleteCommand,
     PutCommand,
     QueryCommand,
     ScanCommand,
@@ -46,21 +47,152 @@ export class ChitRepository {
         return schemes;
     }
 
-    async getMember(chitId: string, userId: string): Promise<ChitMember | null> {
+    async listSchemesWithMemberCounts(): Promise<ChitScheme[]> {
+        const schemes: ChitScheme[] = [];
+        const memberCounts = new Map<string, number>();
+        let exclusiveStartKey: Record<string, unknown> | undefined;
+        do {
+            const result = await ddb.send(new ScanCommand({
+                TableName: CHITS_TABLE,
+                FilterExpression: "#entityType IN (:scheme, :member)",
+                ProjectionExpression: "#chitId, #recordId, #entityType, #name, #description, #addOn, #perks, #packageAmount, #discountType, #discountValue, #payableAmount, #tenureMonths, #monthlyAmount, #joinDeadline, #startDate, #endDate, #reminderDate, #createdAt, #updatedAt, #deletionPending",
+                ExpressionAttributeNames: {
+                    "#chitId": "chitId", "#recordId": "recordId", "#entityType": "entityType", "#name": "name",
+                    "#description": "description", "#addOn": "addOn", "#perks": "perks", "#packageAmount": "packageAmount",
+                    "#discountType": "discountType", "#discountValue": "discountValue", "#payableAmount": "payableAmount",
+                    "#tenureMonths": "tenureMonths", "#monthlyAmount": "monthlyAmount", "#joinDeadline": "joinDeadline",
+                    "#startDate": "startDate", "#endDate": "endDate", "#reminderDate": "reminderDate", "#createdAt": "createdAt",
+                    "#updatedAt": "updatedAt", "#deletionPending": "deletionPending",
+                },
+                ExpressionAttributeValues: { ":scheme": "SCHEME", ":member": "MEMBER" },
+                ConsistentRead: true,
+                ExclusiveStartKey: exclusiveStartKey,
+            }));
+            for (const item of result.Items ?? []) {
+                if (item.entityType === "SCHEME") schemes.push(item as ChitScheme);
+                else if (item.entityType === "MEMBER") memberCounts.set(item.chitId, (memberCounts.get(item.chitId) ?? 0) + 1);
+            }
+            exclusiveStartKey = result.LastEvaluatedKey;
+        } while (exclusiveStartKey);
+        return schemes.map((scheme) => ({ ...scheme, memberCount: memberCounts.get(scheme.chitId) ?? 0 }));
+    }
+
+    async getMember(chitId: string, membershipId: string): Promise<ChitMember | null> {
         const result = await ddb.send(new GetCommand({
             TableName: CHITS_TABLE,
-            Key: { chitId, recordId: `MEMBER#${userId}` },
+            Key: { chitId, recordId: membershipId.startsWith("MEMBER#") ? membershipId : `MEMBER#${membershipId}` },
         }));
         return (result.Item as ChitMember | undefined) ?? null;
     }
 
     async createMember(member: ChitMember) {
-        await ddb.send(new PutCommand({
-            TableName: CHITS_TABLE,
-            Item: member,
-            ConditionExpression: "attribute_not_exists(chitId)",
+        await ddb.send(new TransactWriteCommand({
+            TransactItems: [
+                {
+                    ConditionCheck: {
+                        TableName: CHITS_TABLE,
+                        Key: { chitId: member.chitId, recordId: "SCHEME" },
+                        ConditionExpression: "attribute_exists(chitId) AND attribute_not_exists(deletionPending)",
+                    },
+                },
+                {
+                    Put: {
+                        TableName: CHITS_TABLE,
+                        Item: member,
+                        ConditionExpression: "attribute_not_exists(chitId)",
+                    },
+                },
+            ],
         }));
         return member;
+    }
+
+    async updateMemberBeforePayment(member: ChitMember, expectedVersion: number) {
+        const expressionAttributeNames: Record<string, string> = { "#version": "version" };
+        const expressionAttributeValues: Record<string, unknown> = {
+            ":quantity": member.quantity ?? 1,
+            ":payableAmount": member.payableAmount,
+            ":installments": member.installments,
+            ":version": expectedVersion + 1,
+            ":expectedVersion": expectedVersion,
+            ":updatedAt": member.updatedAt,
+            ":zero": 0,
+        };
+        const setFields = [
+            "quantity = :quantity",
+            "payableAmount = :payableAmount",
+            "installments = :installments",
+            "#version = :version",
+            "updatedAt = :updatedAt",
+        ];
+        const removeFields: string[] = [];
+        if (member.membershipId) {
+            setFields.push("membershipId = :membershipId");
+            expressionAttributeValues[":membershipId"] = member.membershipId;
+        }
+        if (member.selectedPerkId) {
+            setFields.push("selectedPerkId = :selectedPerkId", "selectedPerkLabel = :selectedPerkLabel");
+            expressionAttributeValues[":selectedPerkId"] = member.selectedPerkId;
+            expressionAttributeValues[":selectedPerkLabel"] = member.selectedPerkLabel ?? "";
+        } else {
+            removeFields.push("selectedPerkId", "selectedPerkLabel");
+        }
+        if ((member.discountAmount ?? 0) > 0) {
+            setFields.push("discountAmount = :discountAmount");
+            expressionAttributeValues[":discountAmount"] = member.discountAmount;
+        } else {
+            removeFields.push("discountAmount");
+        }
+        await ddb.send(new UpdateCommand({
+            TableName: CHITS_TABLE,
+            Key: { chitId: member.chitId, recordId: member.recordId },
+            UpdateExpression: `SET ${setFields.join(", ")}${removeFields.length ? ` REMOVE ${removeFields.join(", ")}` : ""}`,
+            ConditionExpression: "#version = :expectedVersion AND totalPaid = :zero",
+            ExpressionAttributeNames: expressionAttributeNames,
+            ExpressionAttributeValues: expressionAttributeValues,
+        }));
+        return { ...member, version: expectedVersion + 1 };
+    }
+
+    async cancelMemberBeforePayment(member: ChitMember) {
+        await ddb.send(new DeleteCommand({
+            TableName: CHITS_TABLE,
+            Key: { chitId: member.chitId, recordId: member.recordId },
+            ConditionExpression: "#version = :version AND totalPaid = :zero",
+            ExpressionAttributeNames: { "#version": "version" },
+            ExpressionAttributeValues: { ":version": member.version, ":zero": 0 },
+        }));
+    }
+
+    async deleteSchemeIfNoMembers(chitId: string) {
+        await ddb.send(new UpdateCommand({
+            TableName: CHITS_TABLE,
+            Key: { chitId, recordId: "SCHEME" },
+            UpdateExpression: "SET deletionPending = :pending",
+            ConditionExpression: "attribute_exists(chitId) AND attribute_not_exists(deletionPending)",
+            ExpressionAttributeValues: { ":pending": true },
+        }));
+        try {
+            const members = await this.listMembers(chitId);
+            if (members.length) throw new Error("SCHEME_HAS_MEMBERS");
+            await ddb.send(new DeleteCommand({
+                TableName: CHITS_TABLE,
+                Key: { chitId, recordId: "SCHEME" },
+                ConditionExpression: "deletionPending = :pending",
+                ExpressionAttributeValues: { ":pending": true },
+            }));
+        } catch (error) {
+            await ddb.send(new UpdateCommand({
+                TableName: CHITS_TABLE,
+                Key: { chitId, recordId: "SCHEME" },
+                UpdateExpression: "REMOVE deletionPending",
+                ConditionExpression: "deletionPending = :pending",
+                ExpressionAttributeValues: { ":pending": true },
+            })).catch(() => undefined);
+            if (error instanceof Error && error.message === "SCHEME_HAS_MEMBERS") return false;
+            throw error;
+        }
+        return true;
     }
 
     async listMembers(chitId: string): Promise<ChitMember[]> {
@@ -71,6 +203,7 @@ export class ChitRepository {
                 TableName: CHITS_TABLE,
                 KeyConditionExpression: "chitId = :chitId",
                 FilterExpression: "entityType = :member",
+                ConsistentRead: true,
                 ExpressionAttributeValues: {
                     ":chitId": chitId,
                     ":member": "MEMBER",
@@ -114,12 +247,13 @@ export class ChitRepository {
         payoutAmount?: number
     ) {
         const updateExpression =
-            "SET installments = :installments, totalPaid = :totalPaid, " +
+            "SET installments = :installments, totalPaid = :totalPaid, payableAmount = :payableAmount, " +
             "#version = :nextVersion, updatedAt = :updatedAt";
         const expressionAttributeNames = { "#version": "version" };
         const expressionAttributeValues = {
             ":installments": member.installments,
             ":totalPaid": member.totalPaid,
+            ":payableAmount": member.payableAmount,
             ":nextVersion": expectedVersion + 1,
             ":expectedVersion": expectedVersion,
             ":updatedAt": member.updatedAt,
@@ -178,13 +312,13 @@ export class ChitRepository {
 
     async markMemberReminderSent(
         chitId: string,
-        userId: string,
+        membershipId: string,
         month: string,
         sentAt: string
     ) {
         await ddb.send(new UpdateCommand({
             TableName: CHITS_TABLE,
-            Key: { chitId, recordId: `MEMBER#${userId}` },
+            Key: { chitId, recordId: membershipId.startsWith("MEMBER#") ? membershipId : `MEMBER#${membershipId}` },
             UpdateExpression: "SET reminderSentAt = :sentAt, reminderSentMonth = :month",
             ConditionExpression: "attribute_not_exists(reminderSentMonth) OR reminderSentMonth <> :month",
             ExpressionAttributeValues: { ":sentAt": sentAt, ":month": month },

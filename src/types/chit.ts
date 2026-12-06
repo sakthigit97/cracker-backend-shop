@@ -45,9 +45,13 @@ export interface ChitScheme {
     reminderDate: string;
     createdAt: string;
     updatedAt: string;
+    deletionPending?: boolean;
+    memberCount?: number;
 }
 
 export interface ChitMember {
+    /** Unique enrollment ID; older records use userId as the enrollment key. */
+    membershipId?: string;
     chitId: string;
     recordId: string;
     entityType: "MEMBER";

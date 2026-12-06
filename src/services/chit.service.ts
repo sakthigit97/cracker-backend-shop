@@ -89,10 +89,10 @@ function money(value: number) {
 }
 
 function wasPaidOnTime(installment: ChitInstallment) {
-    const receivedDate = installment.paymentHistory
+    const paymentDates = installment.paymentHistory
         .map((payment) => payment.receivedDate ?? payment.receivedAt.slice(0, 10))
-        .sort()
-        .at(-1);
+        .sort();
+    const receivedDate = paymentDates[paymentDates.length - 1];
     return installment.status === "paid" && Boolean(receivedDate) && receivedDate! <= installment.dueDate;
 }
 
@@ -271,6 +271,7 @@ export class ChitService {
         const today = todayInIndia();
         return (await this.repo.listSchemes())
             .filter((scheme) =>
+                !scheme.deletionPending &&
                 scheme.endDate >= today &&
                 (scheme.joinDeadline >= today || scheme.startDate <= today)
             )
@@ -278,7 +279,7 @@ export class ChitService {
     }
 
     async listAdminSchemes() {
-        return (await this.repo.listSchemes())
+        return (await this.repo.listSchemesWithMemberCounts())
             .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
     }
 
@@ -293,8 +294,6 @@ export class ChitService {
             throw new ChitError("This scheme is no longer available to join.", 409);
         }
         if (!Number.isSafeInteger(quantity) || quantity < 1) throw new ChitError("Quantity must be a positive whole number.", 400);
-        const existing = await this.repo.getMember(chitId, userId);
-        if (existing) throw new ChitError("You have already joined this scheme.", 409);
         const user = await this.repo.getUser(userId);
         if (!user) throw new ChitError("User profile not found.", 404);
 
@@ -332,9 +331,11 @@ export class ChitService {
             monthlyAmount: Math.floor((totalPayable / (scheme.tenureMonths ?? 1) + Number.EPSILON) * 100) / 100,
         };
         const now = new Date().toISOString();
+        const membershipId = randomUUID();
         return this.repo.createMember({
             chitId,
-            recordId: `MEMBER#${userId}`,
+            membershipId,
+            recordId: `MEMBER#${membershipId}`,
             entityType: "MEMBER",
             schemeId: chitId,
             userId,
@@ -370,6 +371,73 @@ export class ChitService {
             scheme,
             members: await this.repo.listMembers(chitId),
         };
+    }
+
+    private hasNoPayments(member: ChitMember) {
+        return member.totalPaid === 0 && member.installments.every((item) =>
+            item.paidAmount === 0 && item.status === "pending" && item.paymentHistory.length === 0
+        );
+    }
+
+    async updateMembership(
+        chitId: string,
+        membershipId: string,
+        actorId: string,
+        isAdmin: boolean,
+        quantity: number,
+        perkId?: string
+    ) {
+        const member = await this.repo.getMember(chitId, membershipId);
+        if (!member) throw new ChitError("Scheme membership not found.", 404);
+        if (!isAdmin && member.userId !== actorId) throw new ChitError("Forbidden.", 403);
+        if (!this.hasNoPayments(member)) throw new ChitError("A membership cannot be changed after its first payment.", 409);
+        if (!Number.isSafeInteger(quantity) || quantity < 1) throw new ChitError("Quantity must be a positive whole number.", 400);
+        const scheme = await this.repo.getScheme(chitId);
+        if (!scheme) throw new ChitError("Scheme not found.", 404);
+        const configuredPerks = scheme.perks ?? [];
+        let selectedPerk: ChitPerk | undefined;
+        if (configuredPerks.length === 1) selectedPerk = configuredPerks[0];
+        else if (configuredPerks.length > 1) {
+            selectedPerk = configuredPerks.find((perk) => perk.id === perkId);
+            if (!selectedPerk) throw new ChitError("Choose one scheme perk before saving.", 400);
+        }
+        if (perkId && (!selectedPerk || selectedPerk.id !== perkId)) throw new ChitError("The selected scheme perk is not available.", 400);
+        const discountPerUnit = selectedPerk?.kind === "discount"
+            ? money(selectedPerk.discountType === "percentage"
+                ? scheme.packageAmount * Number(selectedPerk.discountValue ?? 0) / 100
+                : Number(selectedPerk.discountValue ?? 0))
+            : 0;
+        const payableAmount = money(scheme.packageAmount * quantity);
+        const membershipScheme = {
+            ...scheme,
+            payableAmount,
+            monthlyAmount: Math.floor((payableAmount / (scheme.tenureMonths ?? 1) + Number.EPSILON) * 100) / 100,
+        };
+        return this.repo.updateMemberBeforePayment({
+            ...member,
+            quantity,
+            ...(selectedPerk ? { selectedPerkId: selectedPerk.id, selectedPerkLabel: selectedPerk.label } : { selectedPerkId: undefined, selectedPerkLabel: undefined }),
+            ...(discountPerUnit > 0 ? { discountAmount: money(discountPerUnit * quantity) } : { discountAmount: undefined }),
+            payableAmount,
+            installments: installmentsFor(membershipScheme),
+            updatedAt: new Date().toISOString(),
+        }, member.version);
+    }
+
+    async cancelMembership(chitId: string, membershipId: string, actorId: string, isAdmin: boolean) {
+        const member = await this.repo.getMember(chitId, membershipId);
+        if (!member) throw new ChitError("Scheme membership not found.", 404);
+        if (!isAdmin && member.userId !== actorId) throw new ChitError("Forbidden.", 403);
+        if (!this.hasNoPayments(member)) throw new ChitError("A membership cannot be cancelled after its first payment.", 409);
+        await this.repo.cancelMemberBeforePayment(member);
+        return { success: true };
+    }
+
+    async deleteScheme(chitId: string) {
+        if (!await this.repo.getScheme(chitId)) throw new ChitError("Scheme not found.", 404);
+        const deleted = await this.repo.deleteSchemeIfNoMembers(chitId);
+        if (!deleted) throw new ChitError("This scheme cannot be deleted because customers have joined it.", 409);
+        return { success: true };
     }
 
     async recordPayment(
@@ -478,7 +546,7 @@ export class ChitService {
                 if (member.reminderSentMonth === reminderMonth) continue;
                 const installment = member.installments.find((item) => item.dueDate.slice(0, 7) === reminderMonth && item.dueDate.endsWith("-05"));
                 if (!installment || installment.status === "paid") continue;
-                const isFinalInstallment = member.installments.at(-1)?.dueDate === installment.dueDate;
+                const isFinalInstallment = member.installments[member.installments.length - 1]?.dueDate === installment.dueDate;
                 const expectedDiscount = isFinalInstallment && finalDiscountIsEarned(member)
                     ? Number(member.discountAmount ?? 0)
                     : 0;
@@ -504,7 +572,7 @@ export class ChitService {
                 }
                 await this.repo.markMemberReminderSent(
                     scheme.chitId,
-                    member.userId,
+                    member.membershipId ?? member.recordId,
                     reminderMonth,
                     new Date().toISOString()
                 );
