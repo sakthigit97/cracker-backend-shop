@@ -91,6 +91,7 @@ provider:
             - dynamodb:Query
             - dynamodb:Scan
             - dynamodb:DeleteItem
+            - dynamodb:ConditionCheckItem
             - dynamodb:BatchGetItem
             - dynamodb:BatchWriteItem
           Resource:

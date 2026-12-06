@@ -78,11 +78,32 @@ export class ChitRepository {
     }
 
     async getMember(chitId: string, membershipId: string): Promise<ChitMember | null> {
+        let memberKey = membershipId;
+        try {
+            // Admin requests may send recordId values such as MEMBER#<uuid>
+            // through an encoded API Gateway path segment.
+            memberKey = decodeURIComponent(membershipId);
+        } catch {
+            // Keep the original value; the lookup below will return no match.
+        }
         const result = await ddb.send(new GetCommand({
             TableName: CHITS_TABLE,
-            Key: { chitId, recordId: membershipId.startsWith("MEMBER#") ? membershipId : `MEMBER#${membershipId}` },
+            Key: { chitId, recordId: memberKey.startsWith("MEMBER#") ? memberKey : `MEMBER#${memberKey}` },
         }));
-        return (result.Item as ChitMember | undefined) ?? null;
+        if (result.Item) return result.Item as ChitMember;
+
+        // Older enrollments may have a membershipId that differs from their
+        // DynamoDB recordId. Resolve those by membership identity, never by
+        // userId unless that user has exactly one enrollment in this scheme.
+        const members = await this.listMembers(chitId);
+        const exactMatch = members.find((member) =>
+            member.membershipId === memberKey || member.recordId === memberKey ||
+            member.recordId === `MEMBER#${memberKey}`
+        );
+        if (exactMatch) return exactMatch;
+
+        const legacyUserMatches = members.filter((member) => member.userId === memberKey);
+        return legacyUserMatches.length === 1 ? legacyUserMatches[0] : null;
     }
 
     async createMember(member: ChitMember) {

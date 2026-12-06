@@ -4083,11 +4083,23 @@ var ChitRepository = class {
     return schemes.map((scheme) => ({ ...scheme, memberCount: memberCounts.get(scheme.chitId) ?? 0 }));
   }
   async getMember(chitId, membershipId) {
+    let memberKey = membershipId;
+    try {
+      memberKey = decodeURIComponent(membershipId);
+    } catch {
+    }
     const result = await ddb.send(new import_lib_dynamodb2.GetCommand({
       TableName: CHITS_TABLE,
-      Key: { chitId, recordId: membershipId.startsWith("MEMBER#") ? membershipId : `MEMBER#${membershipId}` }
+      Key: { chitId, recordId: memberKey.startsWith("MEMBER#") ? memberKey : `MEMBER#${memberKey}` }
     }));
-    return result.Item ?? null;
+    if (result.Item) return result.Item;
+    const members = await this.listMembers(chitId);
+    const exactMatch = members.find(
+      (member) => member.membershipId === memberKey || member.recordId === memberKey || member.recordId === `MEMBER#${memberKey}`
+    );
+    if (exactMatch) return exactMatch;
+    const legacyUserMatches = members.filter((member) => member.userId === memberKey);
+    return legacyUserMatches.length === 1 ? legacyUserMatches[0] : null;
   }
   async createMember(member) {
     await ddb.send(new import_lib_dynamodb2.TransactWriteCommand({
@@ -5038,7 +5050,7 @@ var ChitService = class {
         }
         await this.repo.markMemberReminderSent(
           scheme.chitId,
-          member.membershipId ?? member.recordId,
+          member.recordId,
           reminderMonth,
           (/* @__PURE__ */ new Date()).toISOString()
         );

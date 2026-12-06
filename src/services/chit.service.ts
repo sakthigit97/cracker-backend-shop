@@ -572,7 +572,7 @@ export class ChitService {
                 }
                 await this.repo.markMemberReminderSent(
                     scheme.chitId,
-                    member.membershipId ?? member.recordId,
+                    member.recordId,
                     reminderMonth,
                     new Date().toISOString()
                 );
