@@ -33,7 +33,7 @@ function failure(error: unknown) {
             error.name === "TransactionCanceledException")
     ) {
         return response(409, {
-            message: "The payment or chit balance changed. Refresh and try again.",
+            message: "The chit record changed. Refresh and try again.",
         });
     }
     console.error("Chit request failed", error);
@@ -70,6 +70,9 @@ export const createScheme = async (event: any) => {
             startDate: body.startDate,
             addOn: body.addOn,
             perks: body.perks,
+            maxSelectablePerks: body.maxSelectablePerks === undefined
+                ? undefined
+                : Number(body.maxSelectablePerks),
         });
         return response(201, scheme);
     } catch (error) {
@@ -111,7 +114,12 @@ export const joinScheme = async (event: any) => {
         const chitId = event.pathParameters?.chitId;
         if (!chitId) throw new ChitError("Scheme ID is required.", 400);
         const body = parseBody(event);
-        return response(201, await service.joinScheme(chitId, userId, Number(body.quantity ?? 1), body.perkId));
+        const perkIds = Array.isArray(body.perkIds)
+            ? body.perkIds
+            : body.perkId
+                ? [body.perkId]
+                : undefined;
+        return response(201, await service.joinScheme(chitId, userId, Number(body.quantity ?? 1), perkIds));
     } catch (error) {
         return failure(error);
     }
@@ -134,13 +142,18 @@ export const updateMembership = async (event: any) => {
         const { chitId, membershipId } = event.pathParameters ?? {};
         if (!chitId || !membershipId) throw new ChitError("Scheme and membership IDs are required.", 400);
         const body = parseBody(event);
+        const perkIds = Array.isArray(body.perkIds)
+            ? body.perkIds
+            : body.perkId
+                ? [body.perkId]
+                : undefined;
         const updated = await service.updateMembership(
             chitId,
             membershipId,
             String(payload.userId),
             role === "admin",
             Number(body.quantity ?? 1),
-            body.perkId
+            perkIds
         );
         return response(200, updated);
     } catch (error) {
@@ -197,6 +210,34 @@ export const recordPayment = async (event: any) => {
                 note: body.note,
                 receivedDate: body.receivedDate,
                 paidIntoAccountId: body.paidIntoAccountId,
+            },
+            adminId
+        );
+        return response(200, member);
+    } catch (error) {
+        return failure(error);
+    }
+};
+
+export const editPayment = async (event: any) => {
+    try {
+        const { userId: adminId } = requireRole(event, "admin");
+        const { chitId } = event.pathParameters ?? {};
+        const membershipId = event.pathParameters?.membershipId ?? event.pathParameters?.userId;
+        if (!chitId || !membershipId) {
+            throw new ChitError("Scheme ID and member ID are required.", 400);
+        }
+        const body = parseBody(event);
+        const member = await service.editPayment(
+            chitId,
+            membershipId,
+            {
+                dueDate: body.dueDate,
+                paymentIndex: Number(body.paymentIndex),
+                amount: Number(body.amount),
+                receivedDate: body.receivedDate,
+                paidIntoAccountId: body.paidIntoAccountId,
+                note: body.note,
             },
             adminId
         );

@@ -151,19 +151,14 @@ export class ChitRepository {
             setFields.push("membershipId = :membershipId");
             expressionAttributeValues[":membershipId"] = member.membershipId;
         }
-        if (member.selectedPerkId) {
-            setFields.push("selectedPerkId = :selectedPerkId", "selectedPerkLabel = :selectedPerkLabel");
-            expressionAttributeValues[":selectedPerkId"] = member.selectedPerkId;
-            expressionAttributeValues[":selectedPerkLabel"] = member.selectedPerkLabel ?? "";
+        if (member.selectedPerkIds?.length) {
+            setFields.push("selectedPerkIds = :selectedPerkIds", "selectedPerkLabels = :selectedPerkLabels");
+            expressionAttributeValues[":selectedPerkIds"] = member.selectedPerkIds;
+            expressionAttributeValues[":selectedPerkLabels"] = member.selectedPerkLabels ?? [];
         } else {
-            removeFields.push("selectedPerkId", "selectedPerkLabel");
+            removeFields.push("selectedPerkIds", "selectedPerkLabels", "selectedPerkId", "selectedPerkLabel");
         }
-        if ((member.discountAmount ?? 0) > 0) {
-            setFields.push("discountAmount = :discountAmount");
-            expressionAttributeValues[":discountAmount"] = member.discountAmount;
-        } else {
-            removeFields.push("discountAmount");
-        }
+        removeFields.push("discountAmount");
         await ddb.send(new UpdateCommand({
             TableName: CHITS_TABLE,
             Key: { chitId: member.chitId, recordId: member.recordId },
@@ -175,13 +170,32 @@ export class ChitRepository {
         return { ...member, version: expectedVersion + 1 };
     }
 
-    async cancelMemberBeforePayment(member: ChitMember) {
-        await ddb.send(new DeleteCommand({
+    async cancelMember(member: ChitMember, expectedVersion: number) {
+        await ddb.send(new UpdateCommand({
             TableName: CHITS_TABLE,
             Key: { chitId: member.chitId, recordId: member.recordId },
-            ConditionExpression: "#version = :version AND totalPaid = :zero",
-            ExpressionAttributeNames: { "#version": "version" },
-            ExpressionAttributeValues: { ":version": member.version, ":zero": 0 },
+            UpdateExpression:
+                "SET #membershipStatus = :cancelled, cancelledAt = :cancelledAt, cancelledBy = :cancelledBy, " +
+                "settlementAmount = :settlementAmount, #version = :nextVersion, updatedAt = :updatedAt " +
+                "REMOVE #payoutStatus, readyForPayoutAt",
+            ConditionExpression:
+                "#version = :expectedVersion AND " +
+                "(attribute_not_exists(#membershipStatus) OR #membershipStatus = :active)",
+            ExpressionAttributeNames: {
+                "#membershipStatus": "membershipStatus",
+                "#version": "version",
+                "#payoutStatus": "payoutStatus",
+            },
+            ExpressionAttributeValues: {
+                ":cancelled": "cancelled",
+                ":active": "active",
+                ":cancelledAt": member.cancelledAt,
+                ":cancelledBy": member.cancelledBy,
+                ":settlementAmount": member.settlementAmount ?? 0,
+                ":nextVersion": expectedVersion + 1,
+                ":expectedVersion": expectedVersion,
+                ":updatedAt": member.updatedAt,
+            },
         }));
     }
 
@@ -262,16 +276,12 @@ export class ChitRepository {
         return result.Item ?? null;
     }
 
-    async updateMemberPayments(
-        member: ChitMember,
-        expectedVersion: number,
-        payoutAmount?: number
-    ) {
-        const updateExpression =
-            "SET installments = :installments, totalPaid = :totalPaid, payableAmount = :payableAmount, " +
-            "#version = :nextVersion, updatedAt = :updatedAt";
-        const expressionAttributeNames = { "#version": "version" };
-        const expressionAttributeValues = {
+    async updateMemberPayments(member: ChitMember, expectedVersion: number) {
+        const expressionAttributeNames: Record<string, string> = {
+            "#version": "version",
+            "#payoutStatus": "payoutStatus",
+        };
+        const expressionAttributeValues: Record<string, unknown> = {
             ":installments": member.installments,
             ":totalPaid": member.totalPaid,
             ":payableAmount": member.payableAmount,
@@ -279,51 +289,28 @@ export class ChitRepository {
             ":expectedVersion": expectedVersion,
             ":updatedAt": member.updatedAt,
         };
-
-        if (payoutAmount !== undefined) {
-            await ddb.send(new TransactWriteCommand({
-                TransactItems: [
-                    {
-                        Update: {
-                            TableName: CHITS_TABLE,
-                            Key: {
-                                chitId: member.chitId,
-                                recordId: member.recordId,
-                            },
-                            UpdateExpression: updateExpression,
-                            ConditionExpression: "#version = :expectedVersion",
-                            ExpressionAttributeNames: expressionAttributeNames,
-                            ExpressionAttributeValues: expressionAttributeValues,
-                        },
-                    },
-                    {
-                        Update: {
-                            TableName: USERS_TABLE,
-                            Key: { mobile: member.userId },
-                            UpdateExpression:
-                                "SET #chitBalance = if_not_exists(#chitBalance, :zero) + :payoutAmount",
-                            ConditionExpression: "attribute_exists(mobile)",
-                            ExpressionAttributeNames: {
-                                "#chitBalance": "chitBalance",
-                            },
-                            ExpressionAttributeValues: {
-                                ":zero": 0,
-                                ":payoutAmount": payoutAmount,
-                            },
-                        },
-                    },
-                ],
-            }));
-            return { ...member, version: expectedVersion + 1 };
+        const setFields = [
+            "installments = :installments",
+            "totalPaid = :totalPaid",
+            "payableAmount = :payableAmount",
+            "#version = :nextVersion",
+            "updatedAt = :updatedAt",
+        ];
+        const removeFields: string[] = [];
+        if (member.payoutStatus === "ready" && member.readyForPayoutAt) {
+            setFields.push("#payoutStatus = :payoutStatus", "readyForPayoutAt = :readyForPayoutAt");
+            expressionAttributeValues[":payoutStatus"] = member.payoutStatus;
+            expressionAttributeValues[":readyForPayoutAt"] = member.readyForPayoutAt;
+        } else {
+            removeFields.push("#payoutStatus", "readyForPayoutAt");
         }
-
         await ddb.send(new UpdateCommand({
             TableName: CHITS_TABLE,
             Key: {
                 chitId: member.chitId,
                 recordId: member.recordId,
             },
-            UpdateExpression: updateExpression,
+            UpdateExpression: `SET ${setFields.join(", ")}${removeFields.length ? ` REMOVE ${removeFields.join(", ")}` : ""}`,
             ConditionExpression: "#version = :expectedVersion",
             ExpressionAttributeNames: expressionAttributeNames,
             ExpressionAttributeValues: expressionAttributeValues,

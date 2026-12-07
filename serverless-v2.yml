@@ -417,6 +417,20 @@ functions:
           path: /admin/chits/{chitId}/members/{userId}/payments
           method: POST
 
+  editChitPayment:
+    handler: src/handlers/chit.editPayment
+    events:
+      - httpApi:
+          path: /admin/chits/{chitId}/members/{userId}/payments
+          method: PATCH
+
+  getAdminChitCreditReport:
+    handler: src/handlers/adminChitCreditReport.handler
+    events:
+      - httpApi:
+          path: /admin/reports/chit-credits
+          method: GET
+
   chitReminderScheduler:
     handler: src/handlers/chit.sendScheduledReminders
     events:

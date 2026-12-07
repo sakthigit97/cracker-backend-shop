@@ -12,17 +12,32 @@ export interface ChitInstallment {
     dueDate: string;
     amount: number;
     paidAmount: number;
+    /** Legacy discount metadata retained for existing payment records. */
     discountApplied?: number;
     status: "pending" | "partial" | "paid";
-    paymentHistory: {
-        amount: number;
-        receivedAt: string;
-        receivedBy: string;
-        receivedDate?: string;
-        paidIntoAccountId?: string;
-        paidIntoAccount?: string;
-        note?: string;
-    }[];
+    paymentHistory: ChitPayment[];
+}
+
+export interface ChitPaymentValues {
+    amount: number;
+    receivedDate?: string;
+    paidIntoAccountId?: string;
+    paidIntoAccount?: string;
+    note?: string;
+}
+
+export interface ChitPaymentEdit {
+    editedAt: string;
+    editedBy: string;
+    previous: ChitPaymentValues;
+    updated: ChitPaymentValues;
+}
+
+export interface ChitPayment extends ChitPaymentValues {
+    paymentId?: string;
+    receivedAt: string;
+    receivedBy: string;
+    editHistory?: ChitPaymentEdit[];
 }
 
 export interface ChitScheme {
@@ -33,6 +48,7 @@ export interface ChitScheme {
     description?: string;
     addOn?: string;
     perks?: ChitPerk[];
+    maxSelectablePerks?: number;
     packageAmount: number;
     discountType: ChitDiscountType;
     discountValue: number;
@@ -62,10 +78,19 @@ export interface ChitMember {
     email?: string;
     joinedAt: string;
     quantity?: number;
+    membershipStatus?: "active" | "cancelled";
+    selectedPerkIds?: string[];
+    selectedPerkLabels?: string[];
+    /** Legacy single-perk fields retained for existing enrollments. */
     selectedPerkId?: string;
     selectedPerkLabel?: string;
-    /** Discount reserved for the final installment, earned only by paying every installment on time. */
+    /** Legacy discount metadata retained for existing enrollment records. */
     discountAmount?: number;
+    settlementAmount?: number;
+    cancelledAt?: string;
+    cancelledBy?: string;
+    payoutStatus?: "ready";
+    readyForPayoutAt?: string;
     payableAmount: number;
     totalPaid: number;
     installments: ChitInstallment[];
