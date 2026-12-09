@@ -412,6 +412,9 @@ export class ChitService {
         if (!member) throw new ChitError("Scheme membership not found.", 404);
         if (!isAdmin && member.userId !== actorId) throw new ChitError("Forbidden.", 403);
         if (member.membershipStatus === "cancelled") throw new ChitError("This enrollment has already been cancelled.", 409);
+        if (member.payoutStatus === "redeemed" || member.redeemedAt) {
+            throw new ChitError("A redeemed enrollment cannot be cancelled.", 409);
+        }
         if (!isAdmin && !this.hasNoPayments(member)) {
             throw new ChitError("An enrollment cannot be cancelled by a customer after its first payment.", 409);
         }
@@ -428,6 +431,35 @@ export class ChitService {
             updatedAt: cancelledAt,
         }, member.version);
         return { success: true, settlementAmount };
+    }
+
+    async markRedeemed(chitId: string, membershipId: string, adminId: string, comment: string) {
+        if (typeof comment !== "string" || !comment.trim() || comment.trim().length > 200) {
+            throw new ChitError("Enter a redemption comment of up to 200 characters.", 400);
+        }
+        const member = await this.repo.getMember(chitId, membershipId);
+        if (!member) throw new ChitError("Scheme membership not found.", 404);
+        if (member.membershipStatus === "cancelled") {
+            throw new ChitError("A cancelled enrollment cannot be marked as redeemed.", 409);
+        }
+        if (member.payoutStatus === "redeemed" || member.redeemedAt) {
+            throw new ChitError("This enrollment has already been marked as redeemed.", 409);
+        }
+        const complete = member.installments.every(
+            (item) => item.status === "paid" && item.paidAmount >= item.amount
+        );
+        if (member.payoutStatus !== "ready" || !complete) {
+            throw new ChitError("The enrollment must be fully paid before it can be marked as redeemed.", 409);
+        }
+        const now = new Date().toISOString();
+        return this.repo.markMemberRedeemed({
+            ...member,
+            payoutStatus: "redeemed",
+            redeemedAt: now,
+            redeemedBy: adminId,
+            redemptionComment: comment.trim(),
+            updatedAt: now,
+        }, member.version);
     }
 
     async deleteScheme(chitId: string) {
@@ -546,6 +578,9 @@ export class ChitService {
         const member = await this.repo.getMember(chitId, membershipId);
         if (!member) throw new ChitError("Scheme membership not found.", 404);
         if (member.membershipStatus === "cancelled") throw new ChitError("Payments cannot be edited for a cancelled enrollment.", 409);
+        if (member.payoutStatus === "redeemed" || member.redeemedAt) {
+            throw new ChitError("Payments cannot be edited after an enrollment is redeemed.", 409);
+        }
         const config = await this.configRepo.getGlobalConfig();
         const account = (config?.paymentAccounts ?? []).find((item: any) => item.id === input.paidIntoAccountId && item.isActive !== false);
         if (!account) throw new ChitError("The selected payment account is no longer active. Refresh and choose an active account.", 409);

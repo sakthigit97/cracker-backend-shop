@@ -402,6 +402,13 @@ functions:
           path: /chits/{chitId}/members/{membershipId}
           method: DELETE
 
+  markChitMembershipRedeemed:
+    handler: src/handlers/chit.markRedeemed
+    events:
+      - httpApi:
+          path: /admin/chits/{chitId}/members/{membershipId}/redeem
+          method: POST
+
   listChitMembers:
     handler: src/handlers/chit.listMembers
     events:

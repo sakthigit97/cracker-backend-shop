@@ -3975,6 +3975,7 @@ __export(chit_exports, {
   listMembers: () => listMembers,
   listMySchemes: () => listMySchemes,
   listSchemes: () => listSchemes,
+  markRedeemed: () => markRedeemed,
   recordPayment: () => recordPayment,
   sendScheduledReminders: () => sendScheduledReminders,
   updateMembership: () => updateMembership
@@ -4298,6 +4299,31 @@ var ChitRepository = class {
       ConditionExpression: "#version = :expectedVersion",
       ExpressionAttributeNames: expressionAttributeNames,
       ExpressionAttributeValues: expressionAttributeValues
+    }));
+    return { ...member, version: expectedVersion + 1 };
+  }
+  async markMemberRedeemed(member, expectedVersion) {
+    await ddb.send(new import_lib_dynamodb2.UpdateCommand({
+      TableName: CHITS_TABLE,
+      Key: { chitId: member.chitId, recordId: member.recordId },
+      UpdateExpression: "SET #payoutStatus = :redeemed, redeemedAt = :redeemedAt, redeemedBy = :redeemedBy, redemptionComment = :redemptionComment, #version = :nextVersion, updatedAt = :updatedAt",
+      ConditionExpression: "#version = :expectedVersion AND #payoutStatus = :ready AND (attribute_not_exists(#membershipStatus) OR #membershipStatus = :active) AND attribute_not_exists(redeemedAt)",
+      ExpressionAttributeNames: {
+        "#payoutStatus": "payoutStatus",
+        "#version": "version",
+        "#membershipStatus": "membershipStatus"
+      },
+      ExpressionAttributeValues: {
+        ":redeemed": "redeemed",
+        ":ready": "ready",
+        ":active": "active",
+        ":redeemedAt": member.redeemedAt,
+        ":redeemedBy": member.redeemedBy,
+        ":redemptionComment": member.redemptionComment,
+        ":nextVersion": expectedVersion + 1,
+        ":expectedVersion": expectedVersion,
+        ":updatedAt": member.updatedAt
+      }
     }));
     return { ...member, version: expectedVersion + 1 };
   }
@@ -4910,6 +4936,9 @@ var ChitService = class {
     if (!member) throw new ChitError("Scheme membership not found.", 404);
     if (!isAdmin && member.userId !== actorId) throw new ChitError("Forbidden.", 403);
     if (member.membershipStatus === "cancelled") throw new ChitError("This enrollment has already been cancelled.", 409);
+    if (member.payoutStatus === "redeemed" || member.redeemedAt) {
+      throw new ChitError("A redeemed enrollment cannot be cancelled.", 409);
+    }
     if (!isAdmin && !this.hasNoPayments(member)) {
       throw new ChitError("An enrollment cannot be cancelled by a customer after its first payment.", 409);
     }
@@ -4924,6 +4953,34 @@ var ChitService = class {
       updatedAt: cancelledAt
     }, member.version);
     return { success: true, settlementAmount };
+  }
+  async markRedeemed(chitId, membershipId, adminId, comment) {
+    if (typeof comment !== "string" || !comment.trim() || comment.trim().length > 200) {
+      throw new ChitError("Enter a redemption comment of up to 200 characters.", 400);
+    }
+    const member = await this.repo.getMember(chitId, membershipId);
+    if (!member) throw new ChitError("Scheme membership not found.", 404);
+    if (member.membershipStatus === "cancelled") {
+      throw new ChitError("A cancelled enrollment cannot be marked as redeemed.", 409);
+    }
+    if (member.payoutStatus === "redeemed" || member.redeemedAt) {
+      throw new ChitError("This enrollment has already been marked as redeemed.", 409);
+    }
+    const complete = member.installments.every(
+      (item) => item.status === "paid" && item.paidAmount >= item.amount
+    );
+    if (member.payoutStatus !== "ready" || !complete) {
+      throw new ChitError("The enrollment must be fully paid before it can be marked as redeemed.", 409);
+    }
+    const now = (/* @__PURE__ */ new Date()).toISOString();
+    return this.repo.markMemberRedeemed({
+      ...member,
+      payoutStatus: "redeemed",
+      redeemedAt: now,
+      redeemedBy: adminId,
+      redemptionComment: comment.trim(),
+      updatedAt: now
+    }, member.version);
   }
   async deleteScheme(chitId) {
     if (!await this.repo.getScheme(chitId)) throw new ChitError("Scheme not found.", 404);
@@ -5021,6 +5078,9 @@ var ChitService = class {
     const member = await this.repo.getMember(chitId, membershipId);
     if (!member) throw new ChitError("Scheme membership not found.", 404);
     if (member.membershipStatus === "cancelled") throw new ChitError("Payments cannot be edited for a cancelled enrollment.", 409);
+    if (member.payoutStatus === "redeemed" || member.redeemedAt) {
+      throw new ChitError("Payments cannot be edited after an enrollment is redeemed.", 409);
+    }
     const config = await this.configRepo.getGlobalConfig();
     const account = (config?.paymentAccounts ?? []).find((item) => item.id === input.paidIntoAccountId && item.isActive !== false);
     if (!account) throw new ChitError("The selected payment account is no longer active. Refresh and choose an active account.", 409);
@@ -5314,6 +5374,19 @@ var cancelMembership = async (event) => {
     return failure(error);
   }
 };
+var markRedeemed = async (event) => {
+  try {
+    const { userId: adminId } = requireRole(event, "admin");
+    const { chitId, membershipId } = event.pathParameters ?? {};
+    if (!chitId || !membershipId) {
+      throw new ChitError("Scheme and membership IDs are required.", 400);
+    }
+    const body = parseBody(event);
+    return response(200, await service.markRedeemed(chitId, membershipId, adminId, body.comment));
+  } catch (error) {
+    return failure(error);
+  }
+};
 var listMembers = async (event) => {
   try {
     requireRole(event, "admin");
@@ -5395,6 +5468,7 @@ var sendScheduledReminders = async () => {
   listMembers,
   listMySchemes,
   listSchemes,
+  markRedeemed,
   recordPayment,
   sendScheduledReminders,
   updateMembership

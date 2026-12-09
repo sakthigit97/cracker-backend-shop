@@ -318,6 +318,37 @@ export class ChitRepository {
         return { ...member, version: expectedVersion + 1 };
     }
 
+    async markMemberRedeemed(member: ChitMember, expectedVersion: number) {
+        await ddb.send(new UpdateCommand({
+            TableName: CHITS_TABLE,
+            Key: { chitId: member.chitId, recordId: member.recordId },
+            UpdateExpression:
+                "SET #payoutStatus = :redeemed, redeemedAt = :redeemedAt, redeemedBy = :redeemedBy, redemptionComment = :redemptionComment, " +
+                "#version = :nextVersion, updatedAt = :updatedAt",
+            ConditionExpression:
+                "#version = :expectedVersion AND #payoutStatus = :ready AND " +
+                "(attribute_not_exists(#membershipStatus) OR #membershipStatus = :active) AND " +
+                "attribute_not_exists(redeemedAt)",
+            ExpressionAttributeNames: {
+                "#payoutStatus": "payoutStatus",
+                "#version": "version",
+                "#membershipStatus": "membershipStatus",
+            },
+            ExpressionAttributeValues: {
+                ":redeemed": "redeemed",
+                ":ready": "ready",
+                ":active": "active",
+                ":redeemedAt": member.redeemedAt,
+                ":redeemedBy": member.redeemedBy,
+                ":redemptionComment": member.redemptionComment,
+                ":nextVersion": expectedVersion + 1,
+                ":expectedVersion": expectedVersion,
+                ":updatedAt": member.updatedAt,
+            },
+        }));
+        return { ...member, version: expectedVersion + 1 };
+    }
+
     async markMemberReminderSent(
         chitId: string,
         membershipId: string,

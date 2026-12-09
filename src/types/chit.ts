@@ -89,8 +89,11 @@ export interface ChitMember {
     settlementAmount?: number;
     cancelledAt?: string;
     cancelledBy?: string;
-    payoutStatus?: "ready";
+    payoutStatus?: "ready" | "redeemed";
     readyForPayoutAt?: string;
+    redeemedAt?: string;
+    redeemedBy?: string;
+    redemptionComment?: string;
     payableAmount: number;
     totalPaid: number;
     installments: ChitInstallment[];
