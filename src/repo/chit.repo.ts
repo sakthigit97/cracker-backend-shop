@@ -8,7 +8,7 @@ import {
     UpdateCommand,
 } from "@aws-sdk/lib-dynamodb";
 import { ddb } from "../utils/dynamo";
-import type { ChitMember, ChitScheme } from "../types/chit";
+import type { AdminChitList, ChitMember, ChitScheme } from "../types/chit";
 
 const CHITS_TABLE = process.env.CHITS_TABLE!;
 const USERS_TABLE = process.env.USERS_TABLE!;
@@ -47,22 +47,29 @@ export class ChitRepository {
         return schemes;
     }
 
-    async listSchemesWithMemberCounts(): Promise<ChitScheme[]> {
+    async listSchemesWithMemberCounts(): Promise<AdminChitList> {
         const schemes: ChitScheme[] = [];
         const memberCounts = new Map<string, number>();
+        const statusCounts = {
+            inProgress: 0,
+            cancelled: 0,
+            readyForRedemption: 0,
+            redeemed: 0,
+        };
         let exclusiveStartKey: Record<string, unknown> | undefined;
         do {
             const result = await ddb.send(new ScanCommand({
                 TableName: CHITS_TABLE,
                 FilterExpression: "#entityType IN (:scheme, :member)",
-                ProjectionExpression: "#chitId, #recordId, #entityType, #name, #description, #addOn, #perks, #packageAmount, #discountType, #discountValue, #payableAmount, #tenureMonths, #monthlyAmount, #joinDeadline, #startDate, #endDate, #reminderDate, #createdAt, #updatedAt, #deletionPending",
+                ProjectionExpression: "#chitId, #recordId, #entityType, #name, #description, #addOn, #perks, #packageAmount, #discountType, #discountValue, #payableAmount, #tenureMonths, #monthlyAmount, #joinDeadline, #startDate, #endDate, #reminderDate, #createdAt, #updatedAt, #deletionPending, #membershipStatus, #payoutStatus, #redeemedAt",
                 ExpressionAttributeNames: {
                     "#chitId": "chitId", "#recordId": "recordId", "#entityType": "entityType", "#name": "name",
                     "#description": "description", "#addOn": "addOn", "#perks": "perks", "#packageAmount": "packageAmount",
                     "#discountType": "discountType", "#discountValue": "discountValue", "#payableAmount": "payableAmount",
                     "#tenureMonths": "tenureMonths", "#monthlyAmount": "monthlyAmount", "#joinDeadline": "joinDeadline",
                     "#startDate": "startDate", "#endDate": "endDate", "#reminderDate": "reminderDate", "#createdAt": "createdAt",
-                    "#updatedAt": "updatedAt", "#deletionPending": "deletionPending",
+                    "#updatedAt": "updatedAt", "#deletionPending": "deletionPending", "#membershipStatus": "membershipStatus",
+                    "#payoutStatus": "payoutStatus", "#redeemedAt": "redeemedAt",
                 },
                 ExpressionAttributeValues: { ":scheme": "SCHEME", ":member": "MEMBER" },
                 ConsistentRead: true,
@@ -70,11 +77,25 @@ export class ChitRepository {
             }));
             for (const item of result.Items ?? []) {
                 if (item.entityType === "SCHEME") schemes.push(item as ChitScheme);
-                else if (item.entityType === "MEMBER") memberCounts.set(item.chitId, (memberCounts.get(item.chitId) ?? 0) + 1);
+                else if (item.entityType === "MEMBER") {
+                    memberCounts.set(item.chitId, (memberCounts.get(item.chitId) ?? 0) + 1);
+                    if (item.membershipStatus === "cancelled") {
+                        statusCounts.cancelled += 1;
+                    } else if (item.payoutStatus === "redeemed" || item.redeemedAt) {
+                        statusCounts.redeemed += 1;
+                    } else if (item.payoutStatus === "ready") {
+                        statusCounts.readyForRedemption += 1;
+                    } else {
+                        statusCounts.inProgress += 1;
+                    }
+                }
             }
             exclusiveStartKey = result.LastEvaluatedKey;
         } while (exclusiveStartKey);
-        return schemes.map((scheme) => ({ ...scheme, memberCount: memberCounts.get(scheme.chitId) ?? 0 }));
+        return {
+            schemes: schemes.map((scheme) => ({ ...scheme, memberCount: memberCounts.get(scheme.chitId) ?? 0 })),
+            statusCounts,
+        };
     }
 
     async getMember(chitId: string, membershipId: string): Promise<ChitMember | null> {
@@ -323,7 +344,7 @@ export class ChitRepository {
             TableName: CHITS_TABLE,
             Key: { chitId: member.chitId, recordId: member.recordId },
             UpdateExpression:
-                "SET #payoutStatus = :redeemed, redeemedAt = :redeemedAt, redeemedBy = :redeemedBy, redemptionComment = :redemptionComment, " +
+                "SET #payoutStatus = :redeemed, redeemedAt = :redeemedAt, redeemedBy = :redeemedBy, redemptionComment = :redemptionComment, redemptionHistory = :redemptionHistory, " +
                 "#version = :nextVersion, updatedAt = :updatedAt",
             ConditionExpression:
                 "#version = :expectedVersion AND #payoutStatus = :ready AND " +
@@ -341,6 +362,41 @@ export class ChitRepository {
                 ":redeemedAt": member.redeemedAt,
                 ":redeemedBy": member.redeemedBy,
                 ":redemptionComment": member.redemptionComment,
+                ":redemptionHistory": member.redemptionHistory ?? [],
+                ":nextVersion": expectedVersion + 1,
+                ":expectedVersion": expectedVersion,
+                ":updatedAt": member.updatedAt,
+            },
+        }));
+        return { ...member, version: expectedVersion + 1 };
+    }
+
+    async revertMemberRedeemed(member: ChitMember, expectedVersion: number) {
+        await ddb.send(new UpdateCommand({
+            TableName: CHITS_TABLE,
+            Key: { chitId: member.chitId, recordId: member.recordId },
+            UpdateExpression:
+                "SET #payoutStatus = :ready, #redemptionHistory = :redemptionHistory, " +
+                "#version = :nextVersion, updatedAt = :updatedAt " +
+                "REMOVE #redeemedAt, #redeemedBy, #redemptionComment",
+            ConditionExpression:
+                "#version = :expectedVersion AND " +
+                "(#payoutStatus = :redeemed OR attribute_exists(#redeemedAt)) AND " +
+                "(attribute_not_exists(#membershipStatus) OR #membershipStatus = :active)",
+            ExpressionAttributeNames: {
+                "#payoutStatus": "payoutStatus",
+                "#version": "version",
+                "#membershipStatus": "membershipStatus",
+                "#redeemedAt": "redeemedAt",
+                "#redeemedBy": "redeemedBy",
+                "#redemptionComment": "redemptionComment",
+                "#redemptionHistory": "redemptionHistory",
+            },
+            ExpressionAttributeValues: {
+                ":ready": "ready",
+                ":redeemed": "redeemed",
+                ":active": "active",
+                ":redemptionHistory": member.redemptionHistory ?? [],
                 ":nextVersion": expectedVersion + 1,
                 ":expectedVersion": expectedVersion,
                 ":updatedAt": member.updatedAt,

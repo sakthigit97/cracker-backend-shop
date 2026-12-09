@@ -273,8 +273,11 @@ export class ChitService {
     }
 
     async listAdminSchemes() {
-        return (await this.repo.listSchemesWithMemberCounts())
-            .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+        const result = await this.repo.listSchemesWithMemberCounts();
+        return {
+            ...result,
+            schemes: result.schemes.sort((a, b) => b.createdAt.localeCompare(a.createdAt)),
+        };
     }
 
     private resolveSelectedPerks(scheme: ChitScheme, perkIds?: string[]) {
@@ -458,6 +461,56 @@ export class ChitService {
             redeemedAt: now,
             redeemedBy: adminId,
             redemptionComment: comment.trim(),
+            redemptionHistory: [
+                ...(member.redemptionHistory ?? []),
+                { action: "redeemed", at: now, by: adminId, comment: comment.trim() },
+            ],
+            updatedAt: now,
+        }, member.version);
+    }
+
+    async revertRedeemed(chitId: string, membershipId: string, adminId: string, reason: string) {
+        if (typeof reason !== "string" || !reason.trim() || reason.trim().length > 200) {
+            throw new ChitError("Enter a reason for reverting redemption (up to 200 characters).", 400);
+        }
+        const member = await this.repo.getMember(chitId, membershipId);
+        if (!member) throw new ChitError("Scheme membership not found.", 404);
+        if (member.membershipStatus === "cancelled") {
+            throw new ChitError("A cancelled enrollment cannot have its redemption reverted.", 409);
+        }
+        if (member.payoutStatus !== "redeemed" && !member.redeemedAt) {
+            throw new ChitError("Only a redeemed enrollment can be reverted.", 409);
+        }
+        const complete = member.installments.every(
+            (item) => item.status === "paid" && item.paidAmount >= item.amount
+        );
+        if (!complete) {
+            throw new ChitError("The enrollment must remain fully paid to return it to ready for redemption.", 409);
+        }
+        const now = new Date().toISOString();
+        const redemptionHistory = [...(member.redemptionHistory ?? [])];
+        const latestRedemptionEvent = redemptionHistory[redemptionHistory.length - 1];
+        if (
+            latestRedemptionEvent?.action !== "redeemed" ||
+            (member.redeemedAt && latestRedemptionEvent.at !== member.redeemedAt)
+        ) {
+            redemptionHistory.push({
+                action: "redeemed",
+                at: member.redeemedAt ?? member.updatedAt,
+                by: member.redeemedBy ?? "Not recorded",
+                comment: member.redemptionComment ?? "Legacy redemption record",
+            });
+        }
+        return this.repo.revertMemberRedeemed({
+            ...member,
+            payoutStatus: "ready",
+            redeemedAt: undefined,
+            redeemedBy: undefined,
+            redemptionComment: undefined,
+            redemptionHistory: [
+                ...redemptionHistory,
+                { action: "reverted", at: now, by: adminId, reason: reason.trim() },
+            ],
             updatedAt: now,
         }, member.version);
     }

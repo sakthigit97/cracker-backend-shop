@@ -40,6 +40,10 @@ export interface ChitPayment extends ChitPaymentValues {
     editHistory?: ChitPaymentEdit[];
 }
 
+export type ChitRedemptionHistoryEntry =
+    | { action: "redeemed"; at: string; by: string; comment: string }
+    | { action: "reverted"; at: string; by: string; reason: string };
+
 export interface ChitScheme {
     chitId: string;
     recordId: "SCHEME";
@@ -94,6 +98,7 @@ export interface ChitMember {
     redeemedAt?: string;
     redeemedBy?: string;
     redemptionComment?: string;
+    redemptionHistory?: ChitRedemptionHistoryEntry[];
     payableAmount: number;
     totalPaid: number;
     installments: ChitInstallment[];
@@ -101,6 +106,18 @@ export interface ChitMember {
     reminderSentMonth?: string;
     version: number;
     updatedAt: string;
+}
+
+export interface ChitMemberStatusCounts {
+    inProgress: number;
+    cancelled: number;
+    readyForRedemption: number;
+    redeemed: number;
+}
+
+export interface AdminChitList {
+    schemes: ChitScheme[];
+    statusCounts: ChitMemberStatusCounts;
 }
 
 export class ChitError extends Error {

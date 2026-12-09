@@ -193,6 +193,20 @@ export const markRedeemed = async (event: any) => {
     }
 };
 
+export const revertRedeemed = async (event: any) => {
+    try {
+        const { userId: adminId } = requireRole(event, "admin");
+        const { chitId, membershipId } = event.pathParameters ?? {};
+        if (!chitId || !membershipId) {
+            throw new ChitError("Scheme and membership IDs are required.", 400);
+        }
+        const body = parseBody(event);
+        return response(200, await service.revertRedeemed(chitId, membershipId, adminId, body.reason));
+    } catch (error) {
+        return failure(error);
+    }
+};
+
 export const listMembers = async (event: any) => {
     try {
         requireRole(event, "admin");

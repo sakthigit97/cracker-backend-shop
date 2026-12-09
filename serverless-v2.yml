@@ -1,8 +1,8 @@
 service: sivakassi-pyropark-shop-v2
 
 custom:
-  stage: dev
-  region: ap-south-1
+  stage: prod
+  region: us-east-1
 
 provider:
   name: aws
@@ -407,6 +407,13 @@ functions:
     events:
       - httpApi:
           path: /admin/chits/{chitId}/members/{membershipId}/redeem
+          method: POST
+
+  revertChitMembershipRedemption:
+    handler: src/handlers/chit.revertRedeemed
+    events:
+      - httpApi:
+          path: /admin/chits/{chitId}/members/{membershipId}/revert-redemption
           method: POST
 
   listChitMembers:
